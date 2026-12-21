@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Four ideal gas graphs labeled (a), (b), (c), and (d)">
+  <style>
+    .panel-bg { fill: var(--svg-surface, #ffffff); stroke: var(--svg-border, #d6d3c9); stroke-width: 1.5; }
+    .axis { stroke: var(--svg-ink, #1e293b); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .curve { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.6; fill: none; stroke-linecap: round; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: var(--svg-ink, #1e293b); }
+    .sub { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: var(--svg-muted, #475569); }
+    .tag { font-family: system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .arrow { fill: var(--svg-ink, #1e293b); }
+  </style>
+
+  <!-- Panel (a): P vs V, constant T (wrong: straight line) -->
+  <g transform="translate(12, 12)">
+    <rect class="panel-bg" width="296" height="168" rx="12" />
+    <text class="tag" x="16" y="28">(a)</text>
+    <text class="sub" x="155" y="34" text-anchor="middle">constant T</text>
+    <line class="axis" x1="68" y1="138" x2="68" y2="42" />
+    <line class="axis" x1="68" y1="138" x2="246" y2="138" />
+    <polygon class="arrow" points="68,36 63,46 73,46" />
+    <polygon class="arrow" points="252,138 242,133 242,143" />
+    <text class="lbl" x="50" y="64" text-anchor="end">P</text>
+    <text class="lbl" x="56" y="152" text-anchor="end">O</text>
+    <text class="lbl" x="236" y="158" text-anchor="end">V</text>
+    <line class="curve" x1="88" y1="54" x2="216" y2="128" />
+  </g>
+
+  <!-- Panel (b): PV vs P, constant T (wrong: slanted line through origin) -->
+  <g transform="translate(332, 12)">
+    <rect class="panel-bg" width="296" height="168" rx="12" />
+    <text class="tag" x="16" y="28">(b)</text>
+    <text class="sub" x="155" y="34" text-anchor="middle">constant T</text>
+    <line class="axis" x1="68" y1="138" x2="68" y2="42" />
+    <line class="axis" x1="68" y1="138" x2="246" y2="138" />
+    <polygon class="arrow" points="68,36 63,46 73,46" />
+    <polygon class="arrow" points="252,138 242,133 242,143" />
+    <text class="lbl" x="54" y="64" text-anchor="end">PV</text>
+    <text class="lbl" x="56" y="152" text-anchor="end">O</text>
+    <text class="lbl" x="236" y="158" text-anchor="end">P</text>
+    <path class="curve" d="M 68 138 Q 112 72, 224 66" />
+  </g>
+
+  <!-- Panel (c): PV vs V, constant T (wrong: hyperbola curving down) -->
+  <g transform="translate(12, 200)">
+    <rect class="panel-bg" width="296" height="168" rx="12" />
+    <text class="tag" x="16" y="28">(c)</text>
+    <text class="sub" x="155" y="34" text-anchor="middle">constant T</text>
+    <line class="axis" x1="68" y1="138" x2="68" y2="42" />
+    <line class="axis" x1="68" y1="138" x2="246" y2="138" />
+    <polygon class="arrow" points="68,36 63,46 73,46" />
+    <polygon class="arrow" points="252,138 242,133 242,143" />
+    <text class="lbl" x="54" y="64" text-anchor="end">PV</text>
+    <text class="lbl" x="56" y="152" text-anchor="end">O</text>
+    <text class="lbl" x="236" y="158" text-anchor="end">V</text>
+    <path class="curve" d="M 88 52 C 102 98, 146 118, 224 128" />
+  </g>
+
+  <!-- Panel (d): V vs T, constant P (CORRECT: straight line through origin, V ∝ T) -->
+  <g transform="translate(332, 200)">
+    <rect class="panel-bg" width="296" height="168" rx="12" />
+    <text class="tag" x="16" y="28">(d)</text>
+    <text class="sub" x="155" y="34" text-anchor="middle">constant P</text>
+    <line class="axis" x1="68" y1="138" x2="68" y2="42" />
+    <line class="axis" x1="68" y1="138" x2="246" y2="138" />
+    <polygon class="arrow" points="68,36 63,46 73,46" />
+    <polygon class="arrow" points="252,138 242,133 242,143" />
+    <text class="lbl" x="52" y="64" text-anchor="end">V</text>
+    <text class="lbl" x="56" y="152" text-anchor="end">O</text>
+    <text class="lbl" x="236" y="158" text-anchor="end">T</text>
+    <line class="curve" x1="68" y1="138" x2="226" y2="52" />
+  </g>
+</svg>
