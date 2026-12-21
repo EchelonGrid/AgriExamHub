@@ -2,6 +2,8 @@
    Agri Exam Hub — Modular Exam Engine (Vanilla ES Modules)
    ===================================================================== */
 
+import { SCORE_ENDPOINT } from './config.js';
+
 const STORAGE_PREFIX = 'agri_exam_hub_v1_';
 const THEME_KEY = 'agri_exam_hub_theme';
 
@@ -16,6 +18,7 @@ const state = {
   startedAt: null,
   submittedAt: null,
   timedOut: false,
+  resultSent: false,
   explanationsVisible: false,
   activeSubject: 'all',
   activeStatus: 'all',
@@ -116,6 +119,7 @@ function saveState() {
     startedAt: state.startedAt,
     submittedAt: state.submittedAt,
     timedOut: state.timedOut,
+    resultSent: state.resultSent,
     explanationsVisible: state.explanationsVisible,
   };
   try {
@@ -569,6 +573,7 @@ function startFreshExam() {
   state.startedAt = Date.now();
   state.submittedAt = null;
   state.timedOut = false;
+  state.resultSent = false;
   state.explanationsVisible = false;
   state.activeSubject = 'all';
   state.activeStatus = 'all';
@@ -591,12 +596,49 @@ function resumeSavedExam() {
   state.startedAt = saved.startedAt;
   state.submittedAt = saved.submittedAt;
   state.timedOut = Boolean(saved.timedOut);
+  state.resultSent = Boolean(saved.resultSent);
   state.explanationsVisible = Boolean(saved.explanationsVisible);
   state.activeSubject = 'all';
   state.activeStatus = 'all';
   syncStatusChips();
   enterExamView();
   if (state.phase === 'exam') startTimer();
+}
+
+function submitScoreToSheet(res) {
+  if (!SCORE_ENDPOINT || state.resultSent) return;
+  const subjects = {};
+  for (const b of res.bySubject) {
+    subjects[b.id] = `${b.score.toFixed(2)} / ${b.total}`;
+  }
+  const payload = {
+    examTitle: state.dataset.title,
+    setId: state.setId,
+    totalScore: res.totalScore,
+    correct: res.correct,
+    wrong: res.wrong,
+    skipped: res.skipped,
+    negativeMarks: res.negativeMarks,
+    accuracy: res.accuracy,
+    timeTaken: formatTime(state.elapsedSec),
+    timedOut: state.timedOut,
+    subjects,
+  };
+
+  state.resultSent = true;
+  saveState();
+
+  fetch(SCORE_ENDPOINT, {
+    method: 'POST',
+    mode: 'no-cors',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(payload),
+    keepalive: true,
+  }).catch(() => {
+    // Allow retry if network dropped while submitting
+    state.resultSent = false;
+    saveState();
+  });
 }
 
 function finalizeSubmission(timedOut = false) {
@@ -611,6 +653,9 @@ function finalizeSubmission(timedOut = false) {
   els.resetBtnHeader.hidden = false;
   els.bottomActionBar.hidden = true;
   els.reviewFilters.hidden = false;
+
+  const res = computeScore();
+  submitScoreToSheet(res);
 
   renderScorecard();
   updateProgressUI();
@@ -628,6 +673,7 @@ function resetEverything() {
   state.startedAt = null;
   state.submittedAt = null;
   state.timedOut = false;
+  state.resultSent = false;
   state.explanationsVisible = false;
   state.activeSubject = 'all';
   state.activeStatus = 'all';
