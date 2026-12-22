@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Force triangle for Q33 showing 10 N, P, and resultant R perpendicular to P">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .vec { stroke: var(--svg-ink, #1e293b); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .acc { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: var(--svg-muted, #5b6472); stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: var(--svg-accent, #0f5c45); }
+    .head { fill: var(--svg-ink, #1e293b); }
+    .ahead { fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="308" height="188" rx="12" />
+  <!-- Parallelogram outline -->
+  <line class="dash" x1="150" y1="36" x2="262" y2="150" />
+  <line class="dash" x1="88" y1="36" x2="150" y2="36" />
+  <!-- Force P along base -->
+  <line class="vec" x1="150" y1="150" x2="256" y2="150" />
+  <polygon class="head" points="262,150 252,145 252,155" />
+  <!-- Resultant R vertical (90 deg to P) -->
+  <line class="acc" x1="150" y1="150" x2="150" y2="42" />
+  <polygon class="ahead" points="150,36 145,46 155,46" />
+  <!-- Right angle symbol -->
+  <polyline class="vec" points="150,136 164,136 164,150" style="stroke-width:1.4;" />
+  <!-- 10 N force at 120 deg from P (30 deg left of R) -->
+  <line class="vec" x1="150" y1="150" x2="91" y2="42" />
+  <polygon class="head" points="88,36 88,48 97,43" />
+  <!-- Angle arcs -->
+  <path class="dash" d="M 150 108 A 42 42 0 0 0 130 113" style="stroke-dasharray:none;" />
+  <path class="dash" d="M 184 150 A 34 34 0 0 0 133 121" style="stroke-dasharray:none;" />
+  <!-- Labels -->
+  <text class="lbl" x="206" y="170" text-anchor="middle">P</text>
+  <text class="lbl" x="120" y="28" text-anchor="middle">P</text>
+  <text class="albl" x="164" y="66">R</text>
+  <text class="lbl" x="98" y="108" text-anchor="end">10 N</text>
+  <text class="albl" x="136" y="96" text-anchor="middle">30°</text>
+  <text class="lbl" x="180" y="114">120°</text>
+</svg>

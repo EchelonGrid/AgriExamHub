@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" role="img" aria-label="Carnot cycle P-V diagram for Q47 showing Q1 absorbed and Q2 rejected">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .axis { stroke: var(--svg-ink, #1e293b); stroke-width: 2; fill: none; stroke-linecap: round; }
+    .cycle { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.3; fill: color-mix(in srgb, var(--svg-accent, #0f5c45) 10%, transparent); stroke-linejoin: round; }
+    .qline { stroke: var(--svg-ink, #1e293b); stroke-width: 1.8; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .head { fill: var(--svg-ink, #1e293b); }
+    .ahead { fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="308" height="198" rx="12" />
+  <!-- Axes -->
+  <line class="axis" x1="58" y1="168" x2="58" y2="28" />
+  <line class="axis" x1="58" y1="168" x2="278" y2="168" />
+  <polygon class="head" points="58,22 53,32 63,32" />
+  <polygon class="head" points="284,168 274,163 274,173" />
+  <text class="lbl" x="42" y="102" text-anchor="end">P</text>
+  <text class="lbl" x="168" y="190" text-anchor="middle">V</text>
+  <!-- Carnot cycle loop -->
+  <path class="cycle" d="M 96 58 Q 148 72 204 82 Q 214 114 238 142 Q 178 138 122 126 Q 108 94 96 58 Z" />
+  <!-- Cycle direction arrows -->
+  <polygon class="ahead" points="154,73 145,67 146,77" />
+  <polygon class="ahead" points="222,115 215,107 226,105" />
+  <polygon class="ahead" points="174,137 183,142 183,132" />
+  <polygon class="ahead" points="107,90 105,100 115,97" />
+  <!-- Q1 in (top isothermal) -->
+  <line class="qline" x1="158" y1="36" x2="150" y2="66" />
+  <polygon class="head" points="148,72 146,61 156,64" />
+  <text class="albl" x="165" y="48">Q₁</text>
+  <!-- Q2 out (bottom isothermal) -->
+  <line class="qline" x1="164" y1="134" x2="158" y2="156" />
+  <polygon class="head" points="156,162 154,151 164,154" />
+  <text class="albl" x="170" y="158">Q₂</text>
+</svg>

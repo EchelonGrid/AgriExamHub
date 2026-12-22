@@ -1069,6 +1069,17 @@ button,
   color: var(--accent);
 }
 
+.explanation-figure {
+  margin: 12px auto 2px;
+  max-width: 340px;
+}
+
+.explanation-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .empty-state {
   text-align: center;
   padding: 40px 20px;

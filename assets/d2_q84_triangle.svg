@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" role="img" aria-label="Right triangle with base 3, height 4, and hypotenuse 5 for Q84">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .tri { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.4; fill: color-mix(in srgb, var(--svg-accent, #0f5c45) 8%, transparent); stroke-linejoin: round; }
+    .sq { stroke: var(--svg-ink, #1e293b); stroke-width: 1.5; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+  </style>
+  <rect class="bg" x="6" y="6" width="248" height="158" rx="12" />
+  <polygon class="tri" points="56,130 186,130 186,34" />
+  <polyline class="sq" points="172,130 172,116 186,116" />
+  <text class="lbl" x="121" y="150" text-anchor="middle">3</text>
+  <text class="lbl" x="200" y="88" text-anchor="start">4</text>
+  <text class="lbl" x="112" y="76" text-anchor="end">5</text>
+</svg>

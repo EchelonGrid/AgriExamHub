@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" role="img" aria-label="Triangle ABC with parallel forces P, Q, R at vertices and resultant through centroid O for Q88">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .tri { stroke: var(--svg-ink, #1e293b); stroke-width: 2; fill: none; stroke-linejoin: round; }
+    .med { stroke: var(--svg-muted, #5b6472); stroke-width: 1.4; stroke-dasharray: 4 3; fill: none; }
+    .vec { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.3; fill: none; stroke-linecap: round; }
+    .dot { fill: var(--svg-accent, #0f5c45); }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .ahead { fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="288" height="193" rx="12" />
+  <!-- Triangle ABC -->
+  <polygon class="tri" points="145,32 68,158 228,158" />
+  <!-- Medians intersecting at centroid O (147, 116) -->
+  <line class="med" x1="145" y1="32" x2="148" y2="158" />
+  <line class="med" x1="68" y1="158" x2="186.5" y2="95" />
+  <line class="med" x1="228" y1="158" x2="106.5" y2="95" />
+  <circle class="dot" cx="147" cy="116" r="4" />
+  <!-- Force arrows at vertices -->
+  <line class="vec" x1="145" y1="32" x2="180" y2="62" />
+  <polygon class="ahead" points="184,65 174,62 180,55" />
+  <line class="vec" x1="68" y1="158" x2="108" y2="176" />
+  <polygon class="ahead" points="113,178 103,179 107,170" />
+  <line class="vec" x1="228" y1="158" x2="262" y2="144" />
+  <polygon class="ahead" points="268,142 258,141 261,150" />
+  <!-- Labels -->
+  <text class="lbl" x="145" y="24" text-anchor="middle">A</text>
+  <text class="lbl" x="56" y="164" text-anchor="end">B</text>
+  <text class="lbl" x="234" y="172" text-anchor="start">C</text>
+  <text class="lbl" x="148" y="174" text-anchor="middle">D</text>
+  <text class="lbl" x="195" y="96" text-anchor="start">E</text>
+  <text class="lbl" x="98" y="96" text-anchor="end">F</text>
+  <text class="albl" x="136" y="114" text-anchor="end">O</text>
+  <text class="albl" x="186" y="64" text-anchor="start">P</text>
+  <text class="albl" x="108" y="188" text-anchor="middle">Q = 2</text>
+  <text class="albl" x="266" y="136" text-anchor="middle">R = 2</text>
+</svg>

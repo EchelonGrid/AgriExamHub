@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" role="img" aria-label="Two externally touching circles with centers C1(4,3) and C2(0,0) and radii r1 and r2=3 for Q89">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .cir { stroke: var(--svg-ink, #1e293b); stroke-width: 2.1; fill: color-mix(in srgb, var(--svg-accent, #0f5c45) 6%, transparent); }
+    .rad { stroke: var(--svg-accent, #0f5c45); stroke-width: 2; stroke-linecap: round; }
+    .dot { fill: var(--svg-accent, #0f5c45); }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 12.5px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="328" height="153" rx="12" />
+  <!-- Circle 1: radius 40 (represents r1 = 2) -->
+  <circle class="cir" cx="114" cy="84" r="40" />
+  <!-- Circle 2: radius 60 (represents r2 = 3), touching externally at x=154 -->
+  <circle class="cir" cx="214" cy="84" r="60" />
+  <!-- Line connecting centers -->
+  <line class="rad" x1="114" y1="84" x2="214" y2="84" />
+  <circle class="dot" cx="114" cy="84" r="3.5" />
+  <circle class="dot" cx="214" cy="84" r="3.5" />
+  <circle class="dot" cx="154" cy="84" r="3" />
+  <!-- Labels -->
+  <text class="albl" x="134" y="74" text-anchor="middle">r₁ = ?</text>
+  <text class="albl" x="184" y="74" text-anchor="middle">r₂ = 3</text>
+  <text class="lbl" x="114" y="106" text-anchor="middle">C₁(4, 3)</text>
+  <text class="lbl" x="214" y="106" text-anchor="middle">C₂(0, 0)</text>
+</svg>

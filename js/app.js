@@ -423,8 +423,13 @@ async function renderQuestions() {
     return;
   }
 
-  // Preload any SVG assets referenced by filtered questions
-  const svgPaths = [...new Set(filtered.map((q) => q.image).filter(Boolean))];
+  // Preload any SVG assets referenced by filtered questions (and unlocked explanations)
+  const svgPaths = [
+    ...new Set([
+      ...filtered.map((q) => q.image).filter(Boolean),
+      ...(showExplanations ? filtered.map((q) => q.explanationImage).filter(Boolean) : []),
+    ]),
+  ];
   await Promise.all(svgPaths.map((p) => loadSvgAsset(p)));
 
   const subjectMap = Object.fromEntries(state.dataset.subjects.map((s) => [s.id, s]));
@@ -479,11 +484,17 @@ async function renderQuestions() {
       })
       .join('');
 
+    const explanationFigure =
+      showExplanations && q.explanationImage && state.svgCache[q.explanationImage]
+        ? `<figure class="explanation-figure">${state.svgCache[q.explanationImage]}</figure>`
+        : '';
+
     const explanationHtml = showExplanations
       ? `
         <div class="explanation-box">
           <span class="explanation-label">Explanation · Answer: ${q.answer.map((a) => `(${a})`).join(', ')}</span>
           <div>${escapeHtml(q.explanation)}</div>
+          ${explanationFigure}
         </div>`
       : '';
 

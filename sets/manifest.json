@@ -2,6 +2,17 @@
   "platformTitle": "Agri Exam Hub",
   "sets": [
     {
+      "id": "agri-2021-22-set-kh",
+      "day": 2,
+      "title": "Agri Cluster Admission Test 2026–27",
+      "subtitle": "",
+      "date": "2026-12-22",
+      "questionCount": 100,
+      "durationMinutes": 60,
+      "negativeMark": 0.25,
+      "file": "sets/agri-2021-22-set-kh.json"
+    },
+    {
       "id": "agri-2025-26-set-g",
       "day": 1,
       "title": "Agri Cluster Admission Test 2026–27",
