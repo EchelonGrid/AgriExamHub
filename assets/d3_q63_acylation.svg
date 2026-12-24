@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 135" role="img" aria-label="Friedel-Crafts acylation of benzene with CH3COCl over anhydrous AlCl3 to give acetophenone and HCl">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .bond { stroke: var(--svg-ink, #1e293b); stroke-width: 2; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .pi { stroke: var(--svg-accent, #0f5c45); stroke-width: 1.8; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .head { fill: var(--svg-ink, #1e293b); }
+  </style>
+  <rect class="bg" x="6" y="6" width="348" height="123" rx="12" />
+  <!-- Benzene reactant -->
+  <polygon class="bond" points="48,40 70,53 70,79 48,92 26,79 26,53" />
+  <circle class="pi" cx="48" cy="66" r="14" />
+  <text class="lbl" x="88" y="70" text-anchor="middle">+</text>
+  <text class="lbl" x="128" y="70" text-anchor="middle">CH₃COCl</text>
+  <!-- Arrow -->
+  <line class="bond" x1="164" y1="66" x2="212" y2="66" />
+  <polygon class="head" points="218,66 208,61 208,71" />
+  <text class="albl" x="190" y="54" text-anchor="middle">anhyd. AlCl₃</text>
+  <!-- Acetophenone product -->
+  <polygon class="bond" points="256,40 278,53 278,79 256,92 234,79 234,53" />
+  <circle class="pi" cx="256" cy="66" r="14" />
+  <line class="bond" x1="278" y1="53" x2="294" y2="44" />
+  <text class="albl" x="297" y="47">COCH₃</text>
+  <text class="lbl" x="316" y="88">+ HCl</text>
+</svg>

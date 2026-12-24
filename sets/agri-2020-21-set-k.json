@@ -1,0 +1,1661 @@
+{
+  "id": "agri-2020-21-set-k",
+  "day": 3,
+  "title": "Agri Cluster Admission Test 2026–27",
+  "subtitle": "",
+  "durationMinutes": 60,
+  "negativeMark": 0.25,
+  "subjects": [
+    {
+      "id": "biology",
+      "name": "Biology",
+      "bn": "জীববিজ্ঞান",
+      "range": [
+        1,
+        30
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "bn": "পদার্থবিজ্ঞান",
+      "range": [
+        31,
+        50
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "bn": "রসায়ন",
+      "range": [
+        51,
+        70
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Higher Math",
+      "bn": "উচ্চতর গণিত",
+      "range": [
+        71,
+        90
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "bn": "ইংরেজি",
+      "range": [
+        91,
+        100
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "biology",
+      "text": "সকল সালোকসংশ্লেষিত সবুজ উদ্ভিদ ধারণ করে-",
+      "options": {
+        "a": "Chlorophyll a",
+        "b": "Chlorophyll b",
+        "c": "Chlorophyll c",
+        "d": "Chlorophyll d"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "Chlorophyll a হলদে-সবুজ বর্ণের, যা সকল সালোকসংশ্লেষিত সবুজ উদ্ভিদ ধারণ করে। Chlorophyll b নীলাভ-সবুজ, জ্যান্থোফিল হলদে এবং ক্যারোটিন কমলা বর্ণের।"
+    },
+    {
+      "id": 2,
+      "subject": "biology",
+      "text": "সালোকসংশ্লেষণের সময় মুক্ত অক্সিজেন কোথা থেকে আসে?",
+      "options": {
+        "a": "$\\text{CO}_2$",
+        "b": "Water",
+        "c": "Phosphoglyceric acid",
+        "d": "Chlorophyll"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$12\\text{H}_2\\text{O}^* + 6\\text{CO}_2 \\xrightarrow[\\text{ক্লোরোফিল}]{\\text{সূর্যালোক}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{H}_2\\text{O} + 6\\text{O}_2^*$। সালোকসংশ্লেষণের সময় পানি ($\\text{H}_2\\text{O}$) থেকে অক্সিজেন মুক্ত হয়।"
+    },
+    {
+      "id": 3,
+      "subject": "biology",
+      "text": "সয়াবিন তেলের উৎস-",
+      "options": {
+        "a": "Sesamum indicum",
+        "b": "Glycine max",
+        "c": "Arachis hypogaea",
+        "d": "Helianthus annuus"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "Glycine max হলো সয়াবিন গাছের বৈজ্ঞানিক নাম। Sesamum indicum = তিল, Arachis hypogaea = চিনাবাদাম, Helianthus annuus = সূর্যমুখী।"
+    },
+    {
+      "id": 4,
+      "subject": "biology",
+      "text": "'ক্রোমোসোম নৃত্য' কোষ বিভাজনের কোন দশায় দেখা যায়?",
+      "options": {
+        "a": "Prophase",
+        "b": "Prometaphase",
+        "c": "Anaphase",
+        "d": "Telophase"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "প্রো-মেটাফেজ পর্যায়ে ক্রোমোসোমের সেন্ট্রোমিয়ার স্পিন্ডল যন্ত্রের নির্দিষ্ট তন্তুর সাথে সংযুক্ত হয় এবং কিছুটা আন্দোলিত হয়, যাকে ক্রোমোসোমীয় নৃত্য বলে।"
+    },
+    {
+      "id": 5,
+      "subject": "biology",
+      "text": "বর্ষবলয় উৎপন্ন হয় কোন কারণে-",
+      "options": {
+        "a": "উদ্ভিদের গৌণ বৃদ্ধির জন্য",
+        "b": "কর্ক ক্যাম্বিয়াম সৃষ্টির জন্য",
+        "c": "লেন্টিসেল তৈরির জন্য",
+        "d": "কর্টেক্স বৃদ্ধির জন্য"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "বর্ষবলয় উৎপন্ন হয় উদ্ভিদের গৌণ বৃদ্ধির জন্য। বর্ষবলয় রিং গণনা করে বহুবর্ষজীবী উদ্ভিদের বয়স নির্ণয় করা হয়।"
+    },
+    {
+      "id": 6,
+      "subject": "biology",
+      "text": "কোনটি নিউক্লিয়াস বিহীন জীবিত কোষ?",
+      "options": {
+        "a": "সঙ্গী কোষ",
+        "b": "সিভকোষ",
+        "c": "ফ্লোয়েম প্যারেনকাইমা",
+        "d": "জাইলেম প্যারেনকাইমা"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "পরিণত সিভনল বা সিভকোষে কোনো নিউক্লিয়াস থাকে না। সঙ্গীকোষের নিউক্লিয়াস বড় এবং সাইটোপ্লাজম ঘন থাকে।"
+    },
+    {
+      "id": 7,
+      "subject": "biology",
+      "text": "ক্যারিওগ্যামি কী?",
+      "options": {
+        "a": "দুটি অ্যাসকোস্পোরের মিলন",
+        "b": "দুটি কোষের নিউক্লিয়াসের মিলন",
+        "c": "দুটি কোষের সাইটোপ্লাজমের মিলন",
+        "d": "দুটি কোষের মিলন"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ক্যারিওগ্যামি হলো দুটি কোষের নিউক্লিয়াসের মিলন। দুটি কোষের সাইটোপ্লাজমের মিলনকে প্লাজমোগ্যামি বলে, যা ক্যারিওগ্যামির পূর্ববর্তী ধাপ।"
+    },
+    {
+      "id": 8,
+      "subject": "biology",
+      "text": "মাইটোসিস এর কোন পর্যায়ে ক্রোমোসোম দুটি ক্রোমাটিডে বিভক্ত হয়?",
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "প্রোমেটাফেজ",
+        "c": "মেটাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "প্রোফেজ পর্যায়ে প্রতিটি ক্রোমোসোম সেন্ট্রোমিয়ার ব্যতীত লম্বালম্বিভাবে (অনুদৈর্ঘ্যে) দুটি ক্রোমাটিডে বিভক্ত হয়।"
+    },
+    {
+      "id": 9,
+      "subject": "biology",
+      "text": "সমপার্শ্বীয় মুক্ত ভাস্কুলার বান্ডল পাওয়া যায়-",
+      "options": {
+        "a": "একবীজপত্রী কাণ্ডে",
+        "b": "একবীজপত্রী মূলে",
+        "c": "দ্বিবীজপত্রী কাণ্ডে",
+        "d": "পাতায়"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদ (কুমড়া জাতীয় উদ্ভিদের কাণ্ড ব্যতীত) ও নগ্নবীজী উদ্ভিদের কাণ্ডে মুক্ত সমপার্শ্বীয় (Open collateral) ভাস্কুলার বান্ডল থাকে।"
+    },
+    {
+      "id": 10,
+      "subject": "biology",
+      "text": "কোন উদ্ভিদকে পাম ফার্ন বলা হয়?",
+      "options": {
+        "a": "Thuja",
+        "b": "Pteris",
+        "c": "Gnetum",
+        "d": "Cycas"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "পাম উদ্ভিদ ও ফার্নের পাতার সাথে Cycas-এর পাতার মিল থাকায় Cycas-কে পাম ফার্ন বলা হয়। Pteris-কে সান ফার্ন বলা হয়।"
+    },
+    {
+      "id": 11,
+      "subject": "biology",
+      "text": "গ্লাইকোলাইসিস কোথায় ঘটে?",
+      "options": {
+        "a": "সাইটোপ্লাজম",
+        "b": "ক্লোরোপ্লাস্ট",
+        "c": "রাইবোসোম",
+        "d": "মাইটোকন্ড্রিয়া"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "সবাত শ্বসনের মধ্যে গ্লাইকোলাইসিস ঘটে সাইটোপ্লাজমে। বাকি ধাপগুলো (পাইরুভিক অ্যাসিডের অক্সিডেশন, ক্রেবস চক্র, ইলেকট্রন ট্রান্সপোর্ট) ঘটে মাইটোকন্ড্রিয়ায়।"
+    },
+    {
+      "id": 12,
+      "subject": "biology",
+      "text": "মাছ পানির নিচে শ্বাস নিতে তার শরীরের কোন অংশ ব্যবহার করে?",
+      "options": {
+        "a": "মাছের ফুলকা",
+        "b": "মাছের পাখনা",
+        "c": "মাছের ফুসফুস",
+        "d": "মাছের হৃৎপিণ্ড"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "মাছ পানির নিচে ফুলকার সাহায্যে শ্বাস নেয় এবং পটকা বা বায়ুথলির সাহায্যে পানিতে ভেসে থাকে।"
+    },
+    {
+      "id": 13,
+      "subject": "biology",
+      "text": "জীবের মৃত্যুর জন্য দায়ী জিনকে বলা হয়-",
+      "options": {
+        "a": "Dominant gene",
+        "b": "Binding gene",
+        "c": "Lethal gene",
+        "d": "Complementary gene"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "যেসব জিন হোমোজাইগাস অবস্থায় উপস্থিত থাকলে সংশ্লিষ্ট জীবের মৃত্যু ঘটে, সেসব জিনকে লিথাল জিন (Lethal gene) বলে।"
+    },
+    {
+      "id": 14,
+      "subject": "biology",
+      "text": "ইনসুলিন নিঃসরণকারী গ্রন্থির নাম হলো-",
+      "options": {
+        "a": "যকৃৎ",
+        "b": "ফুসফুস",
+        "c": "প্লীহা",
+        "d": "আইলেটস অব ল্যাঙ্গারহ্যান্স"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "ইনসুলিন অগ্ন্যাশয়ের আইলেটস অব ল্যাঙ্গারহ্যান্স-এর বিটা কোষ থেকে নিঃসৃত হয়।"
+    },
+    {
+      "id": 15,
+      "subject": "biology",
+      "text": "মানবদেহের হৃদযন্ত্রের কোনটিকে Pacemaker বলে?",
+      "options": {
+        "a": "Atrio Ventricular node",
+        "b": "Sino Atrial node",
+        "c": "Bundle of his",
+        "d": "Purkinje fibers"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "Sino Atrial node (SAN)-কে পেসমেকার বা হৃদস্পন্দক বলে, কারণ হৃৎপিণ্ডের প্রতিটি উত্তেজনার তরঙ্গ এখানেই সৃষ্টি হয়।"
+    },
+    {
+      "id": 16,
+      "subject": "biology",
+      "text": "'Theory of natural selection' মতবাদটি কোন পুস্তকে প্রকাশিত হয়?",
+      "options": {
+        "a": "Origin of organic evolution",
+        "b": "Origin of species",
+        "c": "Philosophic Zoologique",
+        "d": "Origin of life"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "চার্লস ডারউইনের 'প্রাকৃতিক নির্বাচন মতবাদ' ১৮৫৯ সালে প্রকাশিত 'Origin of Species by Means of Natural Selection' পুস্তকে প্রকাশিত হয়।"
+    },
+    {
+      "id": 17,
+      "subject": "biology",
+      "text": "পাকস্থলীর প্রাচীরের কোন কোষ $\\text{HCl}$ নিঃসরণ করে?",
+      "options": {
+        "a": "মিউকাস",
+        "b": "পেপটিক",
+        "c": "প্যারাইটাল",
+        "d": "কার্ডিয়াক"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "অক্সিনটিক বা প্যারাইটাল কোষ $\\text{HCl}$ নিঃসরণ করে। মিউকাস কোষ মিউকাস এবং পেপটিক/চীফ কোষ নিষ্ক্রিয় পেপসিনোজেন উৎপন্ন করে।"
+    },
+    {
+      "id": 18,
+      "subject": "biology",
+      "text": "কোন রক্ত কণিকা দেহে অ্যান্টিবডি তৈরি করে?",
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "বেসোফিল",
+        "c": "ইওসিনোফিল",
+        "d": "লিম্ফোসাইট"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "লিম্ফোসাইটগুলো অ্যান্টিবডি সৃষ্টি করে রোগ প্রতিরোধ করে (আণুবীক্ষণিক সৈনিক)। মনোসাইট ও নিউট্রোফিল ফ্যাগোসাইটোসিস করে এবং বেসোফিল হেপারিন উৎপন্ন করে।"
+    },
+    {
+      "id": 19,
+      "subject": "biology",
+      "text": "কী স্থাপনের মাধ্যমে জীববৈচিত্র্য রক্ষা করা যায়?",
+      "options": {
+        "a": "Blood bank",
+        "b": "Gene bank",
+        "c": "Sperm bank",
+        "d": "Hormone bank"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "জিন ব্যাংক (Gene Bank) স্থাপনের মাধ্যমে উদ্ভিদের জিন তত্ত্বের সম্পদ, শস্য প্রকরণ ও বন্য প্রজাতিগুলো সংরক্ষণ করে জীববৈচিত্র্য রক্ষা করা যায়।"
+    },
+    {
+      "id": 20,
+      "subject": "biology",
+      "text": "কোনটি মানবদেহের রাসায়নিক গবেষণাগার হিসেবে পরিচিত?",
+      "options": {
+        "a": "প্লীহা",
+        "b": "ক্ষুদ্রান্ত্র",
+        "c": "যকৃৎ",
+        "d": "অগ্ন্যাশয়"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "যকৃতে নানা ধরনের জৈব রাসায়নিক বিক্রিয়া সংঘটিত হয়ে বিপাক ক্রিয়ায় গুরুত্বপূর্ণ ভূমিকা রাখে বলে একে মানবদেহের জৈব রসায়নাগার/গবেষণাগার বলা হয়।"
+    },
+    {
+      "id": 21,
+      "subject": "biology",
+      "text": "ইলেটরের কাজ কী?",
+      "options": {
+        "a": "খাদ্য তৈরি করা",
+        "b": "খাদ্য সঞ্চয় করা",
+        "c": "বংশ বিস্তারে অংশগ্রহণ করা",
+        "d": "স্পোর নির্গমনে সাহায্য করা"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "ইলেটর হলো আর্দ্রতা পরিবর্তনের সাথে সংকুচিত বা প্রসারিত হওয়া সূক্ষ্ম, কুণ্ডলীত তন্তু যা স্পোরাজিয়াম থেকে স্পোর নির্গমনে ও ছড়িয়ে পড়তে সাহায্য করে।"
+    },
+    {
+      "id": 22,
+      "subject": "biology",
+      "text": "বাংলাদেশের পানিতে আর্সেনিকের সহনীয় মাত্রা কত?",
+      "options": {
+        "a": "$0.01\\text{ mg/L}$",
+        "b": "$0.05\\text{ mg/L}$",
+        "c": "$1.00\\text{ mg/L}$",
+        "d": "$1.50\\text{ mg/L}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "উন্নত দেশগুলোতে আর্সেনিকের সহনীয় মাত্রা $0.01\\text{ mg/L}$, কিন্তু বাংলাদেশসহ উন্নয়নশীল দেশের জন্য সহনীয় মাত্রা $0.05\\text{ mg/L}$ বা $\\text{ppm}$।"
+    },
+    {
+      "id": 23,
+      "subject": "biology",
+      "text": "কোন কোষে একাধিক নিউক্লিয়াস থাকে?",
+      "options": {
+        "a": "লিভার কোষ",
+        "b": "স্নায়ু কোষ",
+        "c": "জনন কোষ",
+        "d": "রক্ত কণিকা"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "একটি লিভার (যকৃৎ) কোষে একাধিক নিউক্লিয়াস থাকতে পারে। স্নায়ু ও শ্বেত রক্ত কণিকায় একটি, জনন কোষে একটি হ্যাপ্লয়েড এবং লোহিত রক্ত কণিকায় কোনো নিউক্লিয়াস থাকে না।"
+    },
+    {
+      "id": 24,
+      "subject": "biology",
+      "text": "কোনটি পাথরের উপর জন্মায়?",
+      "options": {
+        "a": "হ্যালোফাইট",
+        "b": "লিথোফাইট",
+        "c": "ইপিফাইট",
+        "d": "জেরোফাইট"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "পাথরের গায়ে জন্মানো শৈবাল বা উদ্ভিদকে লিথোফাইট বলে। সম্পূর্ণ ভাসমান শৈবাল = ফাইটোপ্লাংকটন, জলাশয়ের তলায় = বেনথিক।"
+    },
+    {
+      "id": 25,
+      "subject": "biology",
+      "text": "মানুষের মস্তিষ্কে কতটি ভেন্ট্রিকল দেখা যায়?",
+      "options": {
+        "a": "$2$",
+        "b": "$3$",
+        "c": "$4$",
+        "d": "$5$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "মানুষের মস্তিষ্কে ৪টি ভেন্ট্রিকল (তরলপূর্ণ গহ্বর) থাকে—২টি পার্শ্বীয় ভেন্ট্রিকল, ৩য় ও ৪র্থ ভেন্ট্রিকল।"
+    },
+    {
+      "id": 26,
+      "subject": "biology",
+      "text": "মানবদেহের দীর্ঘতম কোষ কোনটি?",
+      "options": {
+        "a": "স্নায়ু কোষ",
+        "b": "রক্ত কোষ",
+        "c": "যকৃৎ কোষ",
+        "d": "পেশি কোষ"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "মানবদেহের দীর্ঘতম কোষ হলো স্নায়ু কোষ বা নিউরন, যা প্রায় $1.37$ মিটার লম্বা হতে পারে।"
+    },
+    {
+      "id": 27,
+      "subject": "biology",
+      "text": "ফুসফুসের ক্যান্সারের জন্য দায়ী কোনটি?",
+      "options": {
+        "a": "$\\text{CO}$",
+        "b": "$\\text{Rn}$ (Radon)",
+        "c": "$\\text{MnO}_2$",
+        "d": "$\\text{H}_2\\text{S}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "রেডন ($\\text{Rn}$) একটি তেজস্ক্রিয় গ্যাস, যা অধূমপায়ীদের মধ্যে ফুসফুস ক্যান্সারের দ্বিতীয় প্রধান কারণ হিসেবে বিবেচিত হয়।"
+    },
+    {
+      "id": 28,
+      "subject": "biology",
+      "text": "কোন এনজাইমকে $\\text{DNA}$ এর জন্য Knife বলা হয়?",
+      "options": {
+        "a": "রেস্ট্রিকশন এন্ডোনিউক্লিয়েজ",
+        "b": "পলিমারেজ",
+        "c": "লাইগেজ",
+        "d": "লাইপেজ"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "রেস্ট্রিকশন এন্ডোনিউক্লিয়েজ এনজাইম দিয়ে DNA অণুর সুনির্দিষ্ট সিকোয়েন্স কাটা যায় বলে একে DNA-এর Knife (আণবিক কাঁচি) বলা হয়।"
+    },
+    {
+      "id": 29,
+      "subject": "biology",
+      "text": "মানব শিশুর জন্মের সময় কতটি অস্থি থাকে?",
+      "options": {
+        "a": "২৭০টি",
+        "b": "২০০টি",
+        "c": "২০৬টি",
+        "d": "৩০৬টি"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "মানবশিশুর জন্মের সময় দেহে প্রায় ২৭০টি অস্থি থাকে; পরিণত মানব অন্তঃকঙ্কালে মোট ২০৬টি অস্থি থাকে।"
+    },
+    {
+      "id": 30,
+      "subject": "biology",
+      "text": "কোনটিকে মাস্টার গ্ল্যান্ড বলা হয়?",
+      "options": {
+        "a": "Pituitary gland",
+        "b": "Thyroid gland",
+        "c": "Parotid gland",
+        "d": "Lymph gland"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "পিটুইটারি গ্রন্থিকে প্রভু গ্রন্থি বা Master gland বলা হয়, কারণ এর নিঃসৃত হরমোনগুলো অন্যান্য অন্তঃক্ষরা গ্রন্থির কাজ নিয়ন্ত্রণ করে।"
+    },
+    {
+      "id": 31,
+      "subject": "physics",
+      "text": "$6\\text{ V}$ শক্তির উৎস দ্বারা একটি বাতির মধ্য দিয়ে $0.3\\text{ A}$ বিদ্যুৎ $2$ মিনিট ধরে প্রবাহিত হলো, ঐ $2$ মিনিটে বাতিটি দ্বারা শক্তি ব্যয়ের পরিমাণ কত?",
+      "options": {
+        "a": "$12\\text{ J}$",
+        "b": "$1.8\\text{ J}$",
+        "c": "$216\\text{ J}$",
+        "d": "$220\\text{ J}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$W = VIt = 6 \\times 0.3 \\times (2 \\times 60) = 6 \\times 0.3 \\times 120 = 216\\text{ J}$।"
+    },
+    {
+      "id": 32,
+      "subject": "physics",
+      "text": "একটি সরল দোলকের দৈর্ঘ্য অপরটির দ্বিগুণ। দ্বিতীয় সরল দোলকের দোলনকাল $3\\text{ s}$ হলে, প্রথমটির দোলনকাল কত?",
+      "options": {
+        "a": "$6.20\\text{ s}$",
+        "b": "$5.25\\text{ s}$",
+        "c": "$4.24\\text{ s}$",
+        "d": "$7.80\\text{ s}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$T \\propto \\sqrt{L} \\Rightarrow \\frac{T_1}{T_2} = \\sqrt{\\frac{L_1}{L_2}} = \\sqrt{\\frac{2L_2}{L_2}} = \\sqrt{2} \\Rightarrow T_1 = 3\\sqrt{2} \\approx 4.24\\text{ s}$।"
+    },
+    {
+      "id": 33,
+      "subject": "physics",
+      "text": "সৌরশক্তি কোন পদ্ধতিতে সৃষ্টি হয়?",
+      "options": {
+        "a": "ফিশন",
+        "b": "আবেশিত ফিশন",
+        "c": "রাসায়নিক বিক্রিয়া",
+        "d": "ফিউশন"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "সূর্যের অভ্যন্তরে নিউক্লিয়ার ফিউশন বিক্রিয়ার মাধ্যমে দুটি হালকা নিউক্লিয়াস যুক্ত হয়ে ভারী নিউক্লিয়াস গঠন করে ও প্রচুর শক্তি উৎপন্ন হয়: ${}^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0\\text{n} + \\text{Energy}$।"
+    },
+    {
+      "id": 34,
+      "subject": "physics",
+      "text": "একটি পদার্থে তাপ প্রয়োগ করার পরও তাপমাত্রার পরিবর্তন হয়নি। নিচের কোন উক্তিটি এই ঘটনার উপযুক্ত ব্যাখ্যা প্রদান করে?",
+      "options": {
+        "a": "পদার্থটি অবশ্যই গ্যাস",
+        "b": "পদার্থটির দশা",
+        "c": "পদার্থটির তাপীয় বৈশিষ্ট্য ব্যতিক্রমধর্মী",
+        "d": "চারপাশের পরিবেশের তুলনায় পদার্থের তাপমাত্রা কম"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "তাপ প্রয়োগের পরও তাপমাত্রা অপরিবর্তিত থাকলে বুঝতে হবে পদার্থটির দশা পরিবর্তন (যেমন বরফ গলে পানি হওয়া) হচ্ছে। সরবরাহকৃত তাপ সুপ্ততাপ হিসেবে ব্যবহৃত হয়।"
+    },
+    {
+      "id": 35,
+      "subject": "physics",
+      "text": "একটি কাঠের খণ্ডকে অনুভূমিকের সাথে $60^\\circ$ কোণে $200\\text{ N}$ বল দ্বারা টানা হচ্ছে। বস্তুটির অনুভূমিকের দিকে কার্যকরী বল কত?",
+      "options": {
+        "a": "$100\\text{ N}$",
+        "b": "$200\\text{ N}$",
+        "c": "$125\\text{ N}$",
+        "d": "Zero"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d3_q35_force.svg",
+      "explanation": "অনুভূমিকের দিকে কার্যকরী বল $= 200\\cos 60^\\circ = 200 \\times \\frac{1}{2} = 100\\text{ N}$।"
+    },
+    {
+      "id": 36,
+      "subject": "physics",
+      "text": "বলবিদ্যার বিভিন্ন মৌলিক ভৌত রাশিসমূহ হলো-",
+      "options": {
+        "a": "ভর, বল এবং সময়",
+        "b": "ভর, দৈর্ঘ্য এবং সময়",
+        "c": "বল, শক্তি এবং সময়",
+        "d": "বল, ভর এবং সময়"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "বলবিদ্যার তিনটি মৌলিক ভৌত রাশি হলো ভর, দৈর্ঘ্য এবং সময়। আন্তর্জাতিকভাবে স্বীকৃত মোট মৌলিক রাশি ৭টি।"
+    },
+    {
+      "id": 37,
+      "subject": "physics",
+      "text": "$5\\text{ kg}$ ভরের একটি রাইফেল থেকে $20\\text{ g}$ ভরের একটি বুলেট $1000\\text{ m/s}$ গতিতে ছুটে যায়। পিছন থেকে রাইফেলের ধাক্কার বেগ কত?",
+      "options": {
+        "a": "$4000\\text{ m/s}$",
+        "b": "$4\\text{ m/s}$",
+        "c": "$400\\text{ m/s}$",
+        "d": "$40\\text{ m/s}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ভরবেগের সংরক্ষণ সূত্র অনুযায়ী $MV = -mv \\Rightarrow 5V = -\\frac{20}{1000} \\times 1000 \\Rightarrow V = -4\\text{ m/s}$। তাই পশ্চাৎ বেগের মান $4\\text{ m/s}$।"
+    },
+    {
+      "id": 38,
+      "subject": "physics",
+      "text": "একটি তামার তারের রোধ $R$ হলে, এর দ্বিগুণ দৈর্ঘ্য ও দ্বিগুণ ব্যাসার্ধ বিশিষ্ট একটি তামার তারের রোধ কত?",
+      "options": {
+        "a": "$\\frac{R}{2}$",
+        "b": "$\\frac{R}{4}$",
+        "c": "$R$",
+        "d": "$2R$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$R = \\frac{\\rho L}{\\pi r^2} \\Rightarrow \\frac{R_2}{R_1} = \\frac{L_2}{L_1}\\left(\\frac{r_1}{r_2}\\right)^2 = \\frac{2L_1}{L_1}\\left(\\frac{r_1}{2r_1}\\right)^2 = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow R_2 = \\frac{R}{2}$। (শর্টকাট: $n$ গুণ দৈর্ঘ্য ও $n$ গুণ ব্যাসার্ধ হলে রোধ $= \\frac{R}{n}$)।"
+    },
+    {
+      "id": 39,
+      "subject": "physics",
+      "text": "দুটি সমমানের ভেক্টর একটি বিন্দুতে ক্রিয়াশীল। এদের লব্ধির মান যেকোনো একটি ভেক্টরের মানের সমান। ভেক্টর দুটির মধ্যবর্তী কোণ কত?",
+      "options": {
+        "a": "$120^\\circ$",
+        "b": "$180^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$0^\\circ$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "সমান ভেক্টরের লব্ধি $R = 2P\\cos\\frac{\\alpha}{2}$। এখানে $R = P \\Rightarrow \\cos\\frac{\\alpha}{2} = \\frac{1}{2} \\Rightarrow \\frac{\\alpha}{2} = 60^\\circ \\Rightarrow \\alpha = 120^\\circ$।"
+    },
+    {
+      "id": 40,
+      "subject": "physics",
+      "text": "দুটি বলের লব্ধির মান $40\\text{ N}$, বল দুটির মধ্যে ছোট বলটির মান $30\\text{ N}$ এবং এটি লব্ধি বলের লম্ব বরাবর ক্রিয়া করে। বড় বলটির মান কত?",
+      "options": {
+        "a": "$40\\text{ N}$",
+        "b": "$45\\text{ N}$",
+        "c": "$50\\text{ N}$",
+        "d": "$60\\text{ N}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d3_q40_triangle.svg",
+      "explanation": "সমকোণী ত্রিভুজ অনুযায়ী বড় বল $P^2 = 30^2 + 40^2 = 900 + 1600 = 2500 \\Rightarrow P = 50\\text{ N}$।"
+    },
+    {
+      "id": 41,
+      "subject": "physics",
+      "text": "একটি গাড়ি চলতে থাকলে তার টায়ারের ভিতর কিছু তাপগতীয় প্রক্রিয়া চলে এই প্রক্রিয়াটি হল-",
+      "options": {
+        "a": "সমোষ্ণ প্রক্রিয়া",
+        "b": "রুদ্ধতাপীয় প্রক্রিয়া",
+        "c": "ধ্রুব-আয়তন প্রক্রিয়া",
+        "d": "ধ্রুব-চাপ প্রক্রিয়া"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "চলমান গাড়ির টায়ারের ভিতর বাতাসের আয়তন স্থির থাকে বলে সেখানে ধ্রুব-আয়তন (সমআয়তন) প্রক্রিয়া চলে। তবে টায়ার হঠাৎ ফেটে গেলে সেটি রুদ্ধতাপীয় প্রক্রিয়া।"
+    },
+    {
+      "id": 42,
+      "subject": "physics",
+      "text": "একটি ত্রুটিপূর্ণ থার্মোমিটারের বরফবিন্দু $5^\\circ\\text{C}$ এবং স্টীমবিন্দু $99^\\circ\\text{C}$। যখন এ থার্মোমিটারে $52^\\circ\\text{C}$ প্রদর্শন করে তখন ফারেনহাইট স্কেলে তাপমাত্রা কত?",
+      "options": {
+        "a": "$132^\\circ\\text{F}$",
+        "b": "$122^\\circ\\text{F}$",
+        "c": "$302^\\circ\\text{F}$",
+        "d": "$322^\\circ\\text{F}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\theta_F = \\frac{X_\\theta - X_{\\text{ice}}}{X_{\\text{steam}} - X_{\\text{ice}}} \\times 180 + 32 = \\frac{52 - 5}{99 - 5} \\times 180 + 32 = \\frac{47}{94} \\times 180 + 32 = 90 + 32 = 122^\\circ\\text{F}$।"
+    },
+    {
+      "id": 43,
+      "subject": "physics",
+      "text": "একটি কণা $2.0\\text{ m}$ ব্যাসার্ধের বৃত্তাকার পথে প্রতি মিনিটে $30$ বার আবর্তন করে, এর রৈখিক বেগ কত?",
+      "options": {
+        "a": "$\\pi\\text{ ms}^{-1}$",
+        "b": "$2\\pi\\text{ ms}^{-1}$",
+        "c": "$4\\pi\\text{ ms}^{-1}$",
+        "d": "$0.5\\pi\\text{ ms}^{-1}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$v = \\omega r = \\frac{2\\pi N}{t} r = \\frac{2\\pi \\times 30}{60} \\times 2 = 2\\pi\\text{ ms}^{-1}$।"
+    },
+    {
+      "id": 44,
+      "subject": "physics",
+      "text": "দুইটি সুরশলাকার কম্পাঙ্ক যথাক্রমে $128\\text{ Hz}$ ও $384\\text{ Hz}$। বায়ুতে শলাকা দুইটি হতে সৃষ্ট তরঙ্গ দৈর্ঘ্যের অনুপাত কত?",
+      "options": {
+        "a": "$3 : 1$",
+        "b": "$1 : 3$",
+        "c": "$2 : 1$",
+        "d": "$1 : 2$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "একই মাধ্যমে তরঙ্গের বেগ ধ্রুবক ($f_1\\lambda_1 = f_2\\lambda_2$)। তাই $\\frac{\\lambda_1}{\\lambda_2} = \\frac{f_2}{f_1} = \\frac{384}{128} = \\frac{3}{1} \\Rightarrow \\lambda_1 : \\lambda_2 = 3 : 1$।"
+    },
+    {
+      "id": 45,
+      "subject": "physics",
+      "text": "একটি গাড়ি $10\\text{ ms}^{-1}$ আদিবেগ নিয়ে সমত্বরণে একটি সোজা রাস্তা বরাবর চলছে। $100\\text{ m}$ দূরত্ব অতিক্রম করার পর গাড়িটি $20\\text{ ms}^{-1}$ বেগ প্রাপ্ত হলো। গাড়িটির ত্বরণ কত?",
+      "options": {
+        "a": "$0.67\\text{ ms}^{-2}$",
+        "b": "$6.0\\text{ ms}^{-2}$",
+        "c": "$1.5\\text{ ms}^{-2}$",
+        "d": "$2.5\\text{ ms}^{-2}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$a = \\frac{v^2 - u^2}{2s} = \\frac{20^2 - 10^2}{2 \\times 100} = \\frac{300}{200} = 1.5\\text{ ms}^{-2}$।"
+    },
+    {
+      "id": 46,
+      "subject": "physics",
+      "text": "একটি রাইফেলের গুলি একটি তক্তাকে ভেদ করে। বুলেটের গতি যদি তিনগুণ করা হয়, তবে বুলেটটি কয়টি তক্তা ভেদ করতে পারবে?",
+      "options": {
+        "a": "$3$",
+        "b": "$12$",
+        "c": "$8$",
+        "d": "$9$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "গতিশক্তি $E_k = \\frac{1}{2}mv^2 \\propto v^2$। বেগ $n$ গুণ করলে ভেদকৃত তক্তার সংখ্যা $= n^2 = 3^2 = 9$টি।"
+    },
+    {
+      "id": 47,
+      "subject": "physics",
+      "text": "একটি পুকুর $6$ ফুট গভীর। পানির প্রতিসরাঙ্ক $1.33$ হলে, পুকুরের আপাত গভীরতা কত?",
+      "options": {
+        "a": "$7.98\\text{ ft}$",
+        "b": "$4.10\\text{ ft}$",
+        "c": "$0.22\\text{ ft}$",
+        "d": "$4.51\\text{ ft}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d3_q47_pond.svg",
+      "explanation": "আপাত গভীরতা $= \\frac{\\text{প্রকৃত গভীরতা}}{\\mu} = \\frac{6}{1.33} \\approx 4.51\\text{ ft}$।"
+    },
+    {
+      "id": 48,
+      "subject": "physics",
+      "text": "একটি বৈদ্যুতিক সুইচ 'অন' করলে দশবার পূর্ণ ঘূর্ণনের পর পাখাটির কৌণিক বেগ $20\\text{ rad/s}$ হয়। কৌণিক ত্বরণ কত?",
+      "options": {
+        "a": "$1.83\\text{ rad/s}^2$",
+        "b": "$8.13\\text{ rad/s}^2$",
+        "c": "$3.18\\text{ rad/s}^2$",
+        "d": "$5.17\\text{ rad/s}^2$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\theta = 10 \\times 2\\pi = 20\\pi\\text{ rad}$। অতএব $\\alpha = \\frac{\\omega^2 - \\omega_0^2}{2\\theta} = \\frac{20^2 - 0^2}{2 \\times 20\\pi} = \\frac{10}{\\pi} \\approx 3.18\\text{ rad/s}^2$।"
+    },
+    {
+      "id": 49,
+      "subject": "physics",
+      "text": "একটি সমবাহু প্রিজমের প্রতিসরাঙ্ক $\\sqrt{2}$ হলে, এর ন্যূনতম বিচ্যুতি কোণ কত?",
+      "options": {
+        "a": "$60^\\circ$",
+        "b": "$150^\\circ$",
+        "c": "$30^\\circ$",
+        "d": "$45^\\circ$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\mu = \\frac{\\sin\\left(\\frac{A+\\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)} \\Rightarrow \\sqrt{2} = \\frac{\\sin\\left(\\frac{60^\\circ+\\delta_m}{2}\\right)}{\\sin 30^\\circ} \\Rightarrow \\sin\\left(\\frac{60^\\circ+\\delta_m}{2}\\right) = \\frac{1}{\\sqrt{2}} = \\sin 45^\\circ \\Rightarrow \\delta_m = 30^\\circ$।"
+    },
+    {
+      "id": 50,
+      "subject": "physics",
+      "text": "$1\\text{ kg}$ ভরের তেজস্ক্রিয় মৌলের একটি বস্তুর মধ্যে $48$ দিন পরে ঐ মৌলের মাত্র $0.25\\text{ kg}$ পাওয়া যায়। মৌলটির অর্ধায়ু কত?",
+      "options": {
+        "a": "$24\\text{ days}$",
+        "b": "$12\\text{ days}$",
+        "c": "$36\\text{ days}$",
+        "d": "$72\\text{ days}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$1\\text{ kg} \\xrightarrow{T_{1/2}} 0.5\\text{ kg} \\xrightarrow{T_{1/2}} 0.25\\text{ kg}$। অর্থাৎ $2T_{1/2} = 48 \\Rightarrow T_{1/2} = 24\\text{ days}$।"
+    },
+    {
+      "id": 51,
+      "subject": "chemistry",
+      "text": "হাইড্রোজেনের পারমাণবিক বর্ণালির কোন সিরিজটিতে দৃশ্যমান অঞ্চলের রশ্মি দেখা যায়?",
+      "options": {
+        "a": "Paschen",
+        "b": "Lyman",
+        "c": "Balmer",
+        "d": "Brackett"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "হাইড্রোজেন বর্ণালিতে লাইম্যান ($n_1=1$) = অতিবেগুনি, বামার ($n_1=2$) = দৃশ্যমান, প্যাস্চেন ($n_1=3$), ব্র্যাকেট ($n_1=4$), ফান্ড ($n_1=5$) ও হামফ্রেস ($n_1=6$) = অবলোহিত।"
+    },
+    {
+      "id": 52,
+      "subject": "chemistry",
+      "text": "$10.0\\text{ g}$ অক্সিজেনের অণুর সংখ্যা কত?",
+      "options": {
+        "a": "$3.76 \\times 10^{23}$",
+        "b": "$6.02 \\times 10^{23}$",
+        "c": "$9.63 \\times 10^{23}$",
+        "d": "$1.88 \\times 10^{23}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$n = \\frac{W}{M} = \\frac{N}{N_A} \\Rightarrow N = \\frac{10}{32} \\times 6.02 \\times 10^{23} = 1.88 \\times 10^{23}$টি।"
+    },
+    {
+      "id": 53,
+      "subject": "chemistry",
+      "text": "কোন যৌগটি সবচেয়ে কম তাপমাত্রায় বিয়োজিত হবে?",
+      "options": {
+        "a": "$\\text{Na}_2\\text{CO}_3$",
+        "b": "$\\text{K}_2\\text{CO}_3$",
+        "c": "$\\text{MgCO}_3$",
+        "d": "$\\text{BaCO}_3$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ফাজানের নীতি অনুযায়ী $\\text{Mg}^{2+}$ আয়নের চার্জ বেশি ও আকার সবচেয়ে ছোট হওয়ায় এর পোলারায়ন সর্বাধিক। তাই $\\text{MgCO}_3$ সর্বাধিক সমযোজী এবং সবচেয়ে কম তাপমাত্রায় বিয়োজিত হয়।"
+    },
+    {
+      "id": 54,
+      "subject": "chemistry",
+      "text": "ম্যাগনেসিয়াম ফসফেটের সংকেত কোনটি?",
+      "options": {
+        "a": "$\\text{Mg}_2(\\text{PO}_4)_3$",
+        "b": "$\\text{MgPO}_4$",
+        "c": "$\\text{Mg}_2(\\text{PO}_4)_2$",
+        "d": "$\\text{Mg}_3(\\text{PO}_4)_2$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "ম্যাগনেসিয়াম আয়নের যোজ্যতা $+2$ ($\\text{Mg}^{2+}$) এবং ফসফেট আয়নের যোজ্যতা $-3$ ($\\text{PO}_4^{3-}$)। যোজ্যতা বিনিময় করে সংকেত হয় $\\text{Mg}_3(\\text{PO}_4)_2$।"
+    },
+    {
+      "id": 55,
+      "subject": "chemistry",
+      "text": "কোন যৌগটি জলীয় দ্রবণে সবচেয়ে সহজে হাইড্রোবিশ্লেষিত হয়?",
+      "options": {
+        "a": "$\\text{CCl}_4$",
+        "b": "$\\text{SnCl}_4$",
+        "c": "$\\text{SiCl}_4$",
+        "d": "$\\text{PbCl}_4$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{C}$-এর ফাঁকা $d$ অরবিটাল নেই তাই $\\text{CCl}_4$ আর্দ্র বিশ্লেষিত হয় না। $\\text{Si}$-এর ফাঁকা $3d$ অরবিটাল থাকায় $\\text{SiCl}_4$ সবচেয়ে সহজে আর্দ্র বিশ্লেষিত হয়। ক্রম: $\\text{SiCl}_4 > \\text{SnCl}_4 > \\text{PbCl}_4$।"
+    },
+    {
+      "id": 56,
+      "subject": "chemistry",
+      "text": "বোল্টজম্যান ধ্রুবকের একক কোনটি?",
+      "options": {
+        "a": "$\\text{J/molecule}$",
+        "b": "$\\text{J}\\cdot\\text{S}$",
+        "c": "$\\text{J/K}$",
+        "d": "$\\text{g/cc}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "বোল্টজম্যান ধ্রুবক $k = \\frac{R}{N_A} = \\frac{8.314\\text{ J mol}^{-1}\\text{K}^{-1}}{6.023 \\times 10^{23}\\text{ mol}^{-1}} = 1.38 \\times 10^{-23}\\text{ JK}^{-1}$ বা $\\text{J/K}$।"
+    },
+    {
+      "id": 57,
+      "subject": "chemistry",
+      "text": "এসিড ক্লোরাইডের সাথে অ্যামোনিয়া বা প্রাইমারি অ্যামিন বিক্রিয়া করলে কি উৎপন্ন হয়?",
+      "options": {
+        "a": "Acid amide",
+        "b": "Organic acid",
+        "c": "Alcohol",
+        "d": "Aldehyde"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{R-CO-Cl} + \\text{NH}_3 \\to \\text{R-CO-NH}_2 + \\text{HCl}$ এবং $\\text{R-CO-Cl} + \\text{H}_2\\text{N-CH}_3 \\to \\text{R-CO-NH-CH}_3 + \\text{HCl}$। উভয় ক্ষেত্রেই অ্যাসিড অ্যামাইড (Acid amide) উৎপন্ন হয়।"
+    },
+    {
+      "id": 58,
+      "subject": "chemistry",
+      "text": "রান্নার তৈজসপত্রে ননস্টিক আবরণ হিসাবে কোন পলিমারটি ব্যবহার করা হয়?",
+      "options": {
+        "a": "Orlon",
+        "b": "Teflon",
+        "c": "Polyethene",
+        "d": "PVC"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "রান্নার তৈজসপত্রে ননস্টিক আবরণ হিসেবে টেফলন (Teflon) ব্যবহৃত হয়। অরলন বস্ত্র তৈরিতে, পলিথিন ব্যাগে এবং PVC পাইপ তৈরিতে ব্যবহৃত হয়।"
+    },
+    {
+      "id": 59,
+      "subject": "chemistry",
+      "text": "কোন যৌগটি $sp^3d$ সংকরণ বিশিষ্ট?",
+      "options": {
+        "a": "$\\text{PCl}_3$",
+        "b": "$\\text{PCl}_5$",
+        "c": "$\\text{CCl}_4$",
+        "d": "$\\text{XeF}_6$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$X = \\frac{1}{2}(V + M - C + A)$ সূত্র অনুযায়ী: $\\text{PCl}_5$-এ $X = \\frac{1}{2}(5 + 5) = 5 \\Rightarrow sp^3d$। ($\\text{PCl}_3, \\text{CCl}_4$ হলো $sp^3$ এবং $\\text{XeF}_6$ হলো $sp^3d^3$)।"
+    },
+    {
+      "id": 60,
+      "subject": "chemistry",
+      "text": "বিকিরণগুলোর মধ্যে কোনটির শক্তি সবচেয়ে বেশি?",
+      "options": {
+        "a": "Infrared",
+        "b": "Visible",
+        "c": "Ultraviolet",
+        "d": "Microwave"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "শক্তির ক্রম: গামা > এক্স-রে > অতিবেগুনি (UV) > দৃশ্যমান আলো > অবলোহিত (IR) > মাইক্রোওয়েভ > বেতার তরঙ্গ। প্রদত্ত অপশনে Ultraviolet-এর শক্তি সবচেয়ে বেশি।"
+    },
+    {
+      "id": 61,
+      "subject": "chemistry",
+      "text": "কোন সেটটির সব মৌলগুলোর ইলেকট্রন বিন্যাসে বেজোড় ইলেকট্রন আছে?",
+      "options": {
+        "a": "Ca, Sr, Ba",
+        "b": "Na, Si, S",
+        "c": "Ca, P, Xe",
+        "d": "Zn, Mg, N"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{Na}(11): 3s^1$ (১টি বেজোড়), $\\text{Si}(14): 3p_x^1 3p_y^1 3p_z^0$ (২টি বেজোড়), $\\text{S}(16): 3p_x^2 3p_y^1 3p_z^1$ (২টি বেজোড়)।"
+    },
+    {
+      "id": 62,
+      "subject": "chemistry",
+      "text": "পটাশিয়াম পারম্যাঙ্গানেট-সোডিয়াম অক্সালেট টাইট্রেশনে কোনটি তুমি ব্যবহার করবে?",
+      "options": {
+        "a": "Methyl orange",
+        "b": "Starch",
+        "c": "Diphenylamine",
+        "d": "No indicator"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{KMnO}_4$ হলো স্বনির্দেশক (self-indicator)। এটি নিজেই বর্ণ পরিবর্তনের (গোলাপি → বর্ণহীন) মাধ্যমে সমাপ্তি বিন্দু নির্দেশ করে বলে কোনো বাহ্যিক নির্দেশক লাগে না।"
+    },
+    {
+      "id": 63,
+      "subject": "chemistry",
+      "text": "অনাদ্র্ $\\text{AlCl}_3$ এর উপস্থিতিতে এসিটাইল ক্লোরাইডের সাথে বেনজিন সামান্য উত্তপ্ত করলে কোন দ্রব্যটি উৎপন্ন হয়?",
+      "options": {
+        "a": "Acetone",
+        "b": "Acetophenone",
+        "c": "Phenol",
+        "d": "Benzyl chloride"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d3_q63_acylation.svg",
+      "explanation": "ফ্রিডেল-ক্রাফটস অ্যাসাইলেশন বিক্রিয়ায় বেনজিন ও $\\text{CH}_3\\text{COCl}$ অনাদ্র্ $\\text{AlCl}_3$-এর উপস্থিতিতে বিক্রিয়া করে অ্যাসিটোফেনন (Acetophenone) ও $\\text{HCl}$ উৎপন্ন করে।"
+    },
+    {
+      "id": 64,
+      "subject": "chemistry",
+      "text": "সমুদ্রের পানিতে সোডিয়াম ক্লোরাইডের ঘনত্ব ($\\text{ppt}$) কত?",
+      "options": {
+        "a": "$15$",
+        "b": "$25$",
+        "c": "$35$",
+        "d": "$45$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "সমুদ্রের পানিতে সোডিয়াম ক্লোরাইডের ঘনত্ব $3.5\\%\\text{ (w/w)}$ বা $35\\text{ ppt}$ (parts per thousand)।"
+    },
+    {
+      "id": 65,
+      "subject": "chemistry",
+      "text": "$27^\\circ\\text{C}$ উষ্ণতায় $\\text{O}_2$ অণুর $\\text{rms}$ বেগ কত?",
+      "options": {
+        "a": "$483.62\\text{ ms}^{-1}$",
+        "b": "$438.62\\text{ ms}^{-1}$",
+        "c": "$384.52\\text{ ms}^{-1}$",
+        "d": "$583.62\\text{ ms}^{-1}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$c_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3 \\times 8.314 \\times 300}{32 \\times 10^{-3}}} = 483.62\\text{ ms}^{-1}$।"
+    },
+    {
+      "id": 66,
+      "subject": "chemistry",
+      "text": "কোনটি লুইস এসিড?",
+      "options": {
+        "a": "$\\text{AlCl}_3$",
+        "b": "$\\text{NH}_3$",
+        "c": "$\\text{H}_2\\text{O}$",
+        "d": "$\\text{CH}_3\\text{OH}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "লুইস এসিড ইলেকট্রন জোড় গ্রহণ করে (যেমন $\\text{AlCl}_3, \\text{BF}_3, \\text{Fe}^{3+}$)। $\\text{NH}_3, \\text{H}_2\\text{O}, \\text{CH}_3\\text{OH}$ ইলেকট্রন জোড় দান করে বলে এগুলো লুইস ক্ষার।"
+    },
+    {
+      "id": 67,
+      "subject": "chemistry",
+      "text": "দুটি পেপটাইড বন্ধন যুক্ত হয়ে কি গঠন করে?",
+      "options": {
+        "a": "Glycoside",
+        "b": "Cellulose",
+        "c": "Tripeptide",
+        "d": "Dipeptide"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "দুটি অ্যামাইনো এসিড একটি পেপটাইড বন্ধনে ডাইপেপটাইড এবং তিনটি অ্যামাইনো এসিড দুটি পেপটাইড বন্ধন দ্বারা যুক্ত হয়ে ট্রাইপেপটাইড (Tripeptide) গঠন করে।"
+    },
+    {
+      "id": 68,
+      "subject": "chemistry",
+      "text": "কোনটি সবল তড়িৎ বিশ্লেষ্য (electrolyte)?",
+      "options": {
+        "a": "$\\text{KOH}$",
+        "b": "$\\text{HF}$",
+        "c": "$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$",
+        "d": "$\\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{KOH}$ একটি শক্তিশালী ক্ষার হওয়ায় সবল তড়িৎ বিশ্লেষ্য। $\\text{HF}$ দুর্বল তড়িৎ বিশ্লেষ্য এবং চিনি ও ইথানল তড়িৎ অবিশ্লেষ্য।"
+    },
+    {
+      "id": 69,
+      "subject": "chemistry",
+      "text": "ওয়াটার গ্যাস কোনটি?",
+      "options": {
+        "a": "$\\text{CO} + 3\\text{H}_2$",
+        "b": "$2\\text{CO} + \\text{H}_2$",
+        "c": "$\\text{CO} + \\text{H}_2$",
+        "d": "$\\text{CH}_4 + \\text{H}_2$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ওয়াটার গ্যাস (ব্লু গ্যাস) $= \\text{CO}(g) + \\text{H}_2(g)$। সংশ্লেষ গ্যাস $= \\text{CO} + 3\\text{H}_2$, প্রডিউসার গ্যাস $= 2\\text{CO} + \\text{N}_2$।"
+    },
+    {
+      "id": 70,
+      "subject": "chemistry",
+      "text": "ট্যানারি শিল্পের বর্জ্যে থাকা ক্ষতিকর উপাদান কোনটি?",
+      "options": {
+        "a": "As",
+        "b": "Pb",
+        "c": "Ni",
+        "d": "Cr"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "চামড়া (ট্যানারি) শিল্পে চামড়ার ক্রোম ট্যানিং করা হয়, তাই এর বর্জ্যে ক্ষতিকর ক্রোমিয়াম ($\\text{Cr}$) ধাতু থাকে।"
+    },
+    {
+      "id": 71,
+      "subject": "math",
+      "text": "$y = x + 4$ এবং $y = x$ রেখার লম্ব দূরত্ব কত?",
+      "options": {
+        "a": "$\\sqrt{2}$ একক",
+        "b": "$2\\sqrt{2}$ একক",
+        "c": "$3\\sqrt{2}$ একক",
+        "d": "$4\\sqrt{2}$ একক"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "সমান্তরাল রেখাদ্বয় $x - y + 4 = 0$ ও $x - y = 0$। লম্ব দূরত্ব $= \\left|\\frac{4 - 0}{\\sqrt{1^2 + (-1)^2}}\\right| = \\frac{4}{\\sqrt{2}} = 2\\sqrt{2}$ একক।"
+    },
+    {
+      "id": 72,
+      "subject": "math",
+      "text": "$x$ এর কোন মানের জন্য $y = x + \\frac{1}{x}$ এর ঢাল শূন্য হবে?",
+      "options": {
+        "a": "$1$",
+        "b": "$\\pm \\frac{1}{2}$",
+        "c": "$0$",
+        "d": "$\\pm 1$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\frac{dy}{dx} = 1 - \\frac{1}{x^2} = 0 \\Rightarrow x^2 = 1 \\Rightarrow x = \\pm 1$।"
+    },
+    {
+      "id": 73,
+      "subject": "math",
+      "text": "$y = 2$ এবং $2x - 2y + 3 = 0$ রেখাদ্বয়ের অন্তর্ভুক্ত কোণ কত?",
+      "options": {
+        "a": "$30^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$0^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$y = 2$ রেখার ঢাল $m_1 = 0$ এবং $2x - 2y + 3 = 0$ রেখার ঢাল $m_2 = 1$। অন্তর্ভুক্ত কোণ $\\theta = |\\tan^{-1} m_1 - \\tan^{-1} m_2| = |0^\\circ - 45^\\circ| = 45^\\circ$।"
+    },
+    {
+      "id": 74,
+      "subject": "math",
+      "text": "$(x + 5, 2y + 1) = (2y + 4, 3y)$ হলে, $x$ এর মান কত?",
+      "options": {
+        "a": "$-1$",
+        "b": "$0$",
+        "c": "$1$",
+        "d": "$2$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$2y + 1 = 3y \\Rightarrow y = 1$। আবার $x + 5 = 2y + 4 = 2(1) + 4 = 6 \\Rightarrow x = 1$।"
+    },
+    {
+      "id": 75,
+      "subject": "math",
+      "text": "যদি $e^{xy+1} = 5$ হয় তবে, $\\frac{dy}{dx}$ এর মান কত?",
+      "options": {
+        "a": "$\\frac{\\ln 5}{xy}$",
+        "b": "$-\\frac{\\ln 5}{xy}$",
+        "c": "$-\\frac{y}{x}$",
+        "d": "$\\frac{\\ln 5}{x}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "উভয়পক্ষে $\\ln$ নিলে $xy + 1 = \\ln 5$। $x$-এর সাপেক্ষে অন্তরীকরণ করে $x\\frac{dy}{dx} + y = 0 \\Rightarrow \\frac{dy}{dx} = -\\frac{y}{x}$।"
+    },
+    {
+      "id": 76,
+      "subject": "math",
+      "text": "$y = \\tan^{-1}\\left(\\frac{1+x}{1-x}\\right)$ হলে, $\\frac{dy}{dx} =$ কত?",
+      "options": {
+        "a": "$\\frac{1}{1+x^2}$",
+        "b": "$\\frac{1}{1-x^2}$",
+        "c": "$\\frac{1}{1+x}$",
+        "d": "$\\frac{x}{1+x^2}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$y = \\tan^{-1}(1) + \\tan^{-1}x = \\frac{\\pi}{4} + \\tan^{-1}x \\Rightarrow \\frac{dy}{dx} = \\frac{1}{1+x^2}$।"
+    },
+    {
+      "id": 77,
+      "subject": "math",
+      "text": "$\\lim_{x \\to 0} \\frac{1}{x}\\left\\{\\sqrt{1+x} - \\sqrt{1-x}\\right\\} = ?$",
+      "options": {
+        "a": "$1$",
+        "b": "$x$",
+        "c": "$0$",
+        "d": "$\\infty$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "L'Hôpital নিয়ম প্রয়োগ করে: $\\lim_{x \\to 0} \\left(\\frac{1}{2\\sqrt{1+x}} + \\frac{1}{2\\sqrt{1-x}}\\right) = \\frac{1}{2} + \\frac{1}{2} = 1$।"
+    },
+    {
+      "id": 78,
+      "subject": "math",
+      "text": "$\\int_0^1 \\frac{dx}{\\sqrt{2x - x^2}} = ?$",
+      "options": {
+        "a": "$\\frac{\\pi}{2}$",
+        "b": "$\\frac{\\pi}{4}$",
+        "c": "$\\pi$",
+        "d": "$2\\pi$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\int_0^1 \\frac{dx}{\\sqrt{1 - (x-1)^2}} = \\left[\\sin^{-1}(x-1)\\right]_0^1 = \\sin^{-1}(0) - \\sin^{-1}(-1) = 0 - \\left(-\\frac{\\pi}{2}\\right) = \\frac{\\pi}{2}$।"
+    },
+    {
+      "id": 79,
+      "subject": "math",
+      "text": "$x^2 - 4x + 4 = 0$ সমীকরণের মূলদ্বয় $\\alpha$ এবং $\\beta$ হলে, $\\alpha^3 + \\beta^3$ এর মান কত?",
+      "options": {
+        "a": "$24$",
+        "b": "$32$",
+        "c": "$16$",
+        "d": "$8$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$(x-2)^2 = 0 \\Rightarrow \\alpha = 2, \\beta = 2$। অতএব $\\alpha^3 + \\beta^3 = 2^3 + 2^3 = 8 + 8 = 16$।"
+    },
+    {
+      "id": 80,
+      "subject": "math",
+      "text": "যদি $\\tan^{-1} 2 + \\tan^{-1} 3 + \\tan^{-1} 4 = \\theta$ হয়, তবে $\\tan \\theta = ?$",
+      "options": {
+        "a": "$9$",
+        "b": "$\\frac{7}{2}$",
+        "c": "$\\frac{3}{5}$",
+        "d": "$\\frac{4}{5}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\tan \\theta = \\frac{2 + 3 + 4 - 2\\cdot 3\\cdot 4}{1 - (2\\cdot 3 + 3\\cdot 4 + 4\\cdot 2)} = \\frac{9 - 24}{1 - 26} = \\frac{-15}{-25} = \\frac{3}{5}$।"
+    },
+    {
+      "id": 81,
+      "subject": "math",
+      "text": "$a$ এর মান কত হলে, $a\\hat{i} - 2\\hat{j} + \\hat{k}$ এবং $2a\\hat{i} - a\\hat{j} - 4\\hat{k}$ পরস্পর লম্ব হবে?",
+      "options": {
+        "a": "$-2$ and $1$",
+        "b": "$2$ and $-1$",
+        "c": "$2$ and $1$",
+        "d": "$-2$ and $-1$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "ডট গুণফল $= 0 \\Rightarrow 2a^2 + 2a - 4 = 0 \\Rightarrow a^2 + a - 2 = 0 \\Rightarrow (a+2)(a-1) = 0 \\Rightarrow a = -2, 1$।"
+    },
+    {
+      "id": 82,
+      "subject": "math",
+      "text": "$k$ এর কোন মানের জন্য $(x - y + 3)^2 + (kx + 2)(y - 1) = 0$ সমীকরণটি একটি বৃত্ত হবে?",
+      "options": {
+        "a": "$1$",
+        "b": "$-1$",
+        "c": "$2$",
+        "d": "$-2$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "বৃত্তের সমীকরণে $xy$-এর সহগ শূন্য হতে হয়। বিস্তৃতিতে $xy$-এর সহগ $= -2 + k = 0 \\Rightarrow k = 2$।"
+    },
+    {
+      "id": 83,
+      "subject": "math",
+      "text": "${}^nC_4 = 15,\\; {}^{n+1}C_5 = 21$ হলে, ${}^nP_5$ এর মান কত?",
+      "options": {
+        "a": "$\\frac{6}{5!}$",
+        "b": "$6!$",
+        "c": "$5$",
+        "d": "$5!$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "${}^nC_4 = 15 \\Rightarrow n = 6$ (কারণ ${}^6C_4 = 15$ এবং ${}^7C_5 = 21$)। অতএব ${}^6P_5 = \\frac{6!}{(6-5)!} = 6!$।"
+    },
+    {
+      "id": 84,
+      "subject": "math",
+      "text": "$A + B = \\frac{\\pi}{4}$ হলে, $(1 + \\tan A)(1 + \\tan B)$ এর মান কত?",
+      "options": {
+        "a": "$0$",
+        "b": "$2$",
+        "c": "$1$",
+        "d": "$-1$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$A + B = \\frac{\\pi}{4}$ হলে শর্টকাট অনুযায়ী $(1 + \\tan A)(1 + \\tan B) = 2$। ($A=0, B=\\frac{\\pi}{4}$ বসালে $(1+0)(1+1)=2$)।"
+    },
+    {
+      "id": 85,
+      "subject": "math",
+      "text": "$i^2 = -1$ হলে, $\\frac{i^{-1} - i}{2i^{-1} + i}$ এর মান কত?",
+      "options": {
+        "a": "$-2i$",
+        "b": "$2i$",
+        "c": "$-2$",
+        "d": "$2$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$i^{-1} = -i$ বসিয়ে পাই: $\\frac{-i - i}{-2i + i} = \\frac{-2i}{-i} = 2$।"
+    },
+    {
+      "id": 86,
+      "subject": "math",
+      "text": "$\\sin x + \\operatorname{cosec} x = 2$ হলে, $\\sin^n x + \\operatorname{cosec}^n x$ এর মান কত?",
+      "options": {
+        "a": "$-2$",
+        "b": "$1$",
+        "c": "$1$",
+        "d": "$2$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\sin x + \\frac{1}{\\sin x} = 2 \\Rightarrow (\\sin x - 1)^2 = 0 \\Rightarrow \\sin x = 1$। তাই $\\sin^n x + \\operatorname{cosec}^n x = 1^n + 1^n = 2$।"
+    },
+    {
+      "id": 87,
+      "subject": "math",
+      "text": "$f(x) = x^7 - 6$ হলে, $f^{-1}(x) = ?$",
+      "options": {
+        "a": "$x^7 + 6$",
+        "b": "$\\sqrt[7]{x + 6}$",
+        "c": "$\\sqrt[7]{x - 6}$",
+        "d": "$\\sqrt[7]{x^7 + 6}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$y = x^7 - 6 \\Rightarrow x^7 = y + 6 \\Rightarrow x = \\sqrt[7]{y+6}$। সুতরাং $f^{-1}(x) = \\sqrt[7]{x+6}$।"
+    },
+    {
+      "id": 88,
+      "subject": "math",
+      "text": "যদি $i^2 = -1$ হয়, $i + i^2 + i^3 + \\dots + i^{23}$ এর মান কত?",
+      "options": {
+        "a": "$i$",
+        "b": "$-i$",
+        "c": "$-1$",
+        "d": "$1$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ধারাবাহিক চারটি ঘাতের যোগফল শূন্য ($i^n + i^{n+1} + i^{n+2} + i^{n+3} = 0$)। তাই $(i + i^2 + \\dots + i^{24}) - i^{24} = 0 - 1 = -1$।"
+    },
+    {
+      "id": 89,
+      "subject": "math",
+      "text": "$\\frac{(1+x)^n}{1-x}$ এর বিস্তৃতিতে $x^n$ এর সহগ কত?",
+      "options": {
+        "a": "$2^n$",
+        "b": "$2^{n-1}$",
+        "c": "$2^{4n}$",
+        "d": "$2^n x^n$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "হরে $(1-x)$ থাকলে লবে $x=1$ বসালে $x^n$-এর সহগ পাওয়া যায়। অতএব $(1+1)^n = 2^n$।"
+    },
+    {
+      "id": 90,
+      "subject": "math",
+      "text": "$10, 8, 11, 9, 12$ সংখ্যাগুলোর ভেদাঙ্ক কত?",
+      "options": {
+        "a": "$10$",
+        "b": "$2$",
+        "c": "$\\sqrt{2}$",
+        "d": "$\\sqrt{10}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "গড় $\\bar{x} = 10$। ভেদাঙ্ক $\\sigma^2 = \\frac{(10-10)^2 + (8-10)^2 + (11-10)^2 + (9-10)^2 + (12-10)^2}{5} = \\frac{0+4+1+1+4}{5} = \\frac{10}{5} = 2$।"
+    },
+    {
+      "id": 91,
+      "subject": "english",
+      "text": "What is the synonym of 'Competent'?",
+      "options": {
+        "a": "Honest",
+        "b": "Prudent",
+        "c": "Capable",
+        "d": "Circumspect"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "'Competent' অর্থ দক্ষ, যোগ্য বা সক্ষম। এর সমার্থক শব্দ হলো 'Capable'।"
+    },
+    {
+      "id": 92,
+      "subject": "english",
+      "text": "Choose the correct sentence.",
+      "options": {
+        "a": "I don't like to discuss about politics.",
+        "b": "I don't like to discuss politics.",
+        "c": "I don't like discuss politics.",
+        "d": "I don't like discussing in politics."
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "'Discuss' একটি transitive verb; এর পরে সরাসরি object বসে, কোনো preposition (about, on) বসে না।"
+    },
+    {
+      "id": 93,
+      "subject": "english",
+      "text": "The idiom 'Silver-lining' means-",
+      "options": {
+        "a": "White Flower",
+        "b": "Hope",
+        "c": "Silver Color",
+        "d": "White Color"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "'Silver lining' বাগধারাটির অর্থ হলো বিপদের মাঝেও আশার আলো (Hope)।"
+    },
+    {
+      "id": 94,
+      "subject": "english",
+      "text": "Which of the following is phrasal verb 'to submit a document'?",
+      "options": {
+        "a": "hand in",
+        "b": "put in",
+        "c": "bring in",
+        "d": "set in"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "'Hand in' অর্থ কোনো ফাইল বা কাগজপত্র কর্তৃপক্ষের কাছে (যেমন শিক্ষক বা বসের কাছে) জমা দেওয়া।"
+    },
+    {
+      "id": 95,
+      "subject": "english",
+      "text": "Our 'blessings' come from above. The quoted word is ______.",
+      "options": {
+        "a": "Verb",
+        "b": "Adverb",
+        "c": "Adjective",
+        "d": "Noun"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "Possessive adjective (my, our, your, his, her, their)-এর পরে সাধারণত noun বসে। তাই 'blessings' শব্দটি Noun।"
+    },
+    {
+      "id": 96,
+      "subject": "english",
+      "text": "First language means ______ language (find the appropriate word for the blank space).",
+      "options": {
+        "a": "important",
+        "b": "main",
+        "c": "natural",
+        "d": "official"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "একজন ব্যক্তির first language বা মাতৃভাষা বলতে তার স্বাভাবিক (natural) ভাষাকে নির্দেশ করে।"
+    },
+    {
+      "id": 97,
+      "subject": "english",
+      "text": "How can you do this? Make it passive.",
+      "options": {
+        "a": "How could this be done by you?",
+        "b": "How can this has done by you?",
+        "c": "How can this be done by you?",
+        "d": "How this can be done by you?"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "গঠন: Wh-word + modal verb + object (subject হিসেবে) + be + V3 + by + subject? তাই সঠিক উত্তর 'How can this be done by you?'"
+    },
+    {
+      "id": 98,
+      "subject": "english",
+      "text": "The thief said that he was ashamed of what he ______.",
+      "options": {
+        "a": "has done",
+        "b": "did",
+        "c": "had done",
+        "d": "done"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "অতীতে পরপর দুটি কাজ ঘটলে যে কাজটি আগে ঘটেছে সেটিকে Past Perfect tense-এ লেখা হয়। তাই 'had done' সঠিক।"
+    },
+    {
+      "id": 99,
+      "subject": "english",
+      "text": "Choose the correct 'Indirect Speech' of the following 'Direct Speech': Are You hungry, friends? said the leader.",
+      "options": {
+        "a": "The Leader said addressing them as friends, if they were hungry.",
+        "b": "Addressing them as friends the leader asked if they were hungry.",
+        "c": "Addressing them as friends the leader said if they are hungry.",
+        "d": "Approaching them as friends the leader said if they were hungry."
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "সম্বোধনসূচক শব্দ থাকলে Indirect Speech-এ গঠন হয়: Addressing + object + as + সম্বোধন + asked if/whether + clause।"
+    },
+    {
+      "id": 100,
+      "subject": "english",
+      "text": "My husband's family speak ______ English.",
+      "options": {
+        "a": "the",
+        "b": "a",
+        "c": "an",
+        "d": "no article"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "কোনো ভাষার নামের আগে article বসে না (English = ভাষা, কিন্তু the English = ইংরেজ জাতি)।"
+    }
+  ]
+}
