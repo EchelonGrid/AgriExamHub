@@ -657,7 +657,7 @@ function finalizeSubmission(timedOut = false) {
   state.phase = 'submitted';
   state.timedOut = timedOut;
   state.submittedAt = Date.now();
-  state.explanationsVisible = false;
+  state.explanationsVisible = true;
   saveState();
 
   els.submitBtn.hidden = true;
