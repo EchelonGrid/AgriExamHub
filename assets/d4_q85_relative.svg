@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 195" role="img" aria-label="Velocity vector diagram showing car at 8 km/h, thrown object at 16 km/h at 120 degrees, and resultant perpendicular to car">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .vec { stroke: var(--svg-ink, #1e293b); stroke-width: 2.2; fill: none; stroke-linecap: round; }
+    .acc { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.5; fill: none; stroke-linecap: round; }
+    .dash { stroke: var(--svg-muted, #5b6472); stroke-width: 1.4; stroke-dasharray: 4 3; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: var(--svg-ink, #1e293b); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .head { fill: var(--svg-ink, #1e293b); }
+    .ahead { fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="308" height="183" rx="12" />
+  <!-- Origin (150, 148) -->
+  <!-- Car velocity u = 8 km/h right -->
+  <line class="vec" x1="150" y1="148" x2="232" y2="148" />
+  <polygon class="head" points="238,148 228,143 228,153" />
+  <!-- Resultant R vertical (90 deg to car) -->
+  <line class="acc" x1="150" y1="148" x2="150" y2="42" />
+  <polygon class="ahead" points="150,36 145,46 155,46" />
+  <!-- Right angle symbol -->
+  <polyline class="vec" points="150,134 164,134 164,148" style="stroke-width:1.4;" />
+  <!-- Throw velocity v = 16 km/h at 120 deg from car -->
+  <line class="vec" x1="150" y1="148" x2="96" y2="42" />
+  <polygon class="head" points="93,36 93,47 102,43" />
+  <!-- Parallelogram completion -->
+  <line class="dash" x1="93" y1="36" x2="150" y2="36" />
+  <line class="dash" x1="150" y1="36" x2="238" y2="148" />
+  <!-- 120° arc -->
+  <path class="dash" d="M 182 148 A 32 32 0 0 0 135 120" style="stroke-dasharray:none;" />
+  <!-- Labels -->
+  <text class="lbl" x="196" y="170" text-anchor="middle">Car: 8 km/h</text>
+  <text class="lbl" x="108" y="102" text-anchor="end">Object: 16 km/h</text>
+  <text class="albl" x="160" y="64">Resultant</text>
+  <text class="albl" x="160" y="79">(90° to car)</text>
+  <text class="lbl" x="180" y="114">120°</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" role="img" aria-label="Sine wave showing phase difference 3 pi by 2 corresponds to path difference 3 lambda by 4">
+  <style>
+    .bg { fill: var(--svg-surface, #faf9f6); stroke: var(--svg-border, #d8d2c5); stroke-width: 1.5; }
+    .axis { stroke: var(--svg-muted, #5b6472); stroke-width: 1.3; }
+    .wave { stroke: var(--svg-ink, #1e293b); stroke-width: 2; fill: none; }
+    .seg { stroke: var(--svg-accent, #0f5c45); stroke-width: 2.8; fill: none; }
+    .tick { stroke: var(--svg-muted, #5b6472); stroke-width: 1.1; stroke-dasharray: 3 3; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 600; fill: var(--svg-muted, #5b6472); }
+    .albl { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: var(--svg-accent, #0f5c45); }
+    .dot { fill: var(--svg-accent, #0f5c45); }
+  </style>
+  <rect class="bg" x="6" y="6" width="328" height="153" rx="12" />
+  <line class="axis" x1="28" y1="84" x2="312" y2="84" />
+  <!-- One full wavelength: x=36 to x=276 (240px = λ = 2π) -->
+  <!-- Highlighted 3λ/4 segment: x=36 to x=216 -->
+  <path class="seg" d="M 36 84 C 56 32, 76 32, 96 84 C 116 136, 136 136, 156 84 C 176 32, 196 32, 216 84" />
+  <path class="wave" d="M 216 84 C 236 136, 256 136, 276 84" />
+  <line class="tick" x1="36" y1="42" x2="36" y2="122" />
+  <line class="tick" x1="216" y1="42" x2="216" y2="122" />
+  <circle class="dot" cx="36" cy="84" r="4" />
+  <circle class="dot" cx="216" cy="84" r="4" />
+  <!-- Top bracket -->
+  <polyline points="36,34 36,28 216,28 216,34" fill="none" stroke="var(--svg-accent, #0f5c45)" stroke-width="1.6" />
+  <text class="albl" x="126" y="22" text-anchor="middle">Δφ = 3π/2   ⇒   Δx = 3λ/4</text>
+  <!-- Bottom labels -->
+  <text class="lbl" x="36" y="140" text-anchor="middle">0</text>
+  <text class="lbl" x="96" y="140" text-anchor="middle">λ/4</text>
+  <text class="lbl" x="156" y="140" text-anchor="middle">λ/2</text>
+  <text class="albl" x="216" y="140" text-anchor="middle">3λ/4</text>
+  <text class="lbl" x="276" y="140" text-anchor="middle">λ</text>
+</svg>

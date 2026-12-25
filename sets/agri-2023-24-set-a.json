@@ -1,0 +1,1660 @@
+{
+  "id": "agri-2023-24-set-a",
+  "day": 4,
+  "title": "Agri Cluster Admission Test 2026–27",
+  "subtitle": "",
+  "durationMinutes": 60,
+  "negativeMark": 0.25,
+  "subjects": [
+    {
+      "id": "biology",
+      "name": "Biology",
+      "bn": "জীববিজ্ঞান",
+      "range": [
+        1,
+        30
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "bn": "পদার্থবিজ্ঞান",
+      "range": [
+        31,
+        50
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "bn": "রসায়ন",
+      "range": [
+        51,
+        70
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Higher Math",
+      "bn": "উচ্চতর গণিত",
+      "range": [
+        71,
+        90
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "bn": "ইংরেজি",
+      "range": [
+        91,
+        100
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "biology",
+      "text": "কোনটি রুই মাছের স্পর্শ ইন্দ্রিয়ের কাজ করে?",
+      "options": {
+        "a": "সাইক্লয়েড আঁইশ",
+        "b": "বায়ুথলি",
+        "c": "পার্শ্বীয় রেখা",
+        "d": "কানকো"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "রুই মাছে খাঁজ ও গর্তের সমন্বয়ে পার্শ্বরেখা অঙ্গ (lateral line) গঠিত হয়। এতে সংবেদী কোষ থাকে যা পানির চাপ, কম্পন ও স্পর্শ ইন্দ্রিয় হিসেবে কাজ করে এবং বিভিন্ন রাসায়নিক সংবেদ গ্রহণ করে।"
+    },
+    {
+      "id": 2,
+      "subject": "biology",
+      "text": "পাকস্থলীর যে অংশে অন্ননালি উন্মুক্ত হয় তার নাম কি?",
+      "options": {
+        "a": "বড় বাঁক",
+        "b": "ফান্ডাস",
+        "c": "পাইলোরাস",
+        "d": "কার্ডিয়া"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "পাকস্থলীর যে অংশে অন্ননালি উন্মুক্ত হয় তাকে কার্ডিয়া (Cardia) বলে। উপরের গম্বুজাকৃতির অংশটি ফান্ডাস এবং ক্ষুদ্রান্ত্রে (ডিওডেনামে) উন্মুক্ত হওয়ার নিচের অংশটি পাইলোরাস।"
+    },
+    {
+      "id": 3,
+      "subject": "biology",
+      "text": "নিম্নোক্ত কোন অঙ্গে স্থিতিস্থাপক তরুণাস্থি থাকে?",
+      "options": {
+        "a": "হিউমেরাস",
+        "b": "শ্বাসনালি",
+        "c": "বহিঃকর্ণ",
+        "d": "স্বরযন্ত্র"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "বহিঃকর্ণ (পিনা), ইউস্টেশিয়ান নালি ও আলজিহ্বা (এপিগ্লটিস)-এ স্থিতিস্থাপক (Elastic) তরুণাস্থি থাকে। শ্বাসনালি ও স্বরযন্ত্রে থাকে হায়ালিন তরুণাস্থি।"
+    },
+    {
+      "id": 4,
+      "subject": "biology",
+      "text": "কোন শারীরবৃত্তীয় গঠনটি পেশিকে অস্থির সাথে যুক্ত করে?",
+      "options": {
+        "a": "তরুণাস্থি",
+        "b": "অ্যাবডাক্টর",
+        "c": "লিগামেন্ট",
+        "d": "টেন্ডন"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "টেন্ডন (Tendon) পেশিকে অস্থির সাথে যুক্ত করে। অন্যদিকে লিগামেন্ট (Ligament) একটি অস্থিকে অন্য অস্থির সাথে যুক্ত করে।"
+    },
+    {
+      "id": 5,
+      "subject": "biology",
+      "text": "পানিতে সাঁতার কাটার জন্য কোন প্রাণীর অগ্রপদ বৈঠার মত রূপান্তরিত হয়েছে?",
+      "options": {
+        "a": "হাঙ্গর",
+        "b": "তিমি",
+        "c": "ব্যাঙ",
+        "d": "টুনা মাছ"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "তিমি জলজ স্তন্যপায়ী প্রাণী। জলজ জীবনে অভিযোজনের জন্য তথা পানিতে সাঁতার কাটার জন্য এর অগ্রপদ বৈঠার মতো ফ্লিপার (flipper) গঠন করে।"
+    },
+    {
+      "id": 6,
+      "subject": "biology",
+      "text": "কোন প্রাণীর রক্ত সংবহনতন্ত্র মুক্ত?",
+      "options": {
+        "a": "ঘাসফড়িং",
+        "b": "রুই",
+        "c": "পাখি",
+        "d": "মানুষ"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "আর্থ্রোপোডা পর্বের প্রাণী ঘাসফড়িং-এর রক্ত সংবহনতন্ত্র মুক্ত প্রকৃতির (রক্ত হিমোসিল নামক দেহগহ্বরে প্রবাহিত হয়)। রুই মাছ, পাখি ও মানুষের রক্ত সংবহনতন্ত্র বদ্ধ প্রকৃতির।"
+    },
+    {
+      "id": 7,
+      "subject": "biology",
+      "text": "কোন কোষ থাকার কারণে হাইড্রা মারা যায় না?",
+      "options": {
+        "a": "নিডোব্লাস্ট কোষ",
+        "b": "পেশিআবরণী কোষ",
+        "c": "জনন কোষ",
+        "d": "ইন্টারস্টিশিয়াল কোষ"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "হাইড্রার ইন্টারস্টিশিয়াল কোষ টোটিপোটেন্ট প্রকৃতির—এটি যেকোনো ধরনের কোষে রূপান্তরিত হতে পারে। প্রতি ৪৫ দিন পরপর হাইড্রার দেহের সব কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হয় বলে হাইড্রা কার্যত অমর।"
+    },
+    {
+      "id": 8,
+      "subject": "biology",
+      "text": "ঘাসফড়িং এর রূপান্তর কোন ধরনের?",
+      "options": {
+        "a": "সম্পূর্ণ রূপান্তর",
+        "b": "অসম্পূর্ণ রূপান্তর",
+        "c": "মেটাবোলাস",
+        "d": "হেমিমেটাবোলাস"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ঘাসফড়িং-এ অসম্পূর্ণ রূপান্তর (Incomplete metamorphosis) ঘটে—ডিম → নিম্ফ → পূর্ণাঙ্গ ঘাসফড়িং (পিউপা দশা থাকে না)। একে ইংরেজিতে হেমিমেটাবোলাস রূপান্তরও বলা হয়।"
+    },
+    {
+      "id": 9,
+      "subject": "biology",
+      "text": "স্নায়ুতন্ত্র কোন ভ্রূণীয় স্তর থেকে উদ্ভূত হয়?",
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "মেজোডার্মিস",
+        "c": "এক্টোডার্ম",
+        "d": "এন্ডোডার্ম"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "সমগ্র স্নায়ুতন্ত্র, ত্বকের এপিডার্মিস, চোখ, অন্তঃকর্ণ ও দাঁতের এনামেল ভ্রূণীয় এক্টোডার্ম স্তর থেকে উৎপন্ন হয়। পেশি ও কঙ্কালতন্ত্র মেসোডার্ম থেকে এবং পরিপাক ও শ্বসনতন্ত্রের অন্তঃস্তর এন্ডোডার্ম থেকে গঠিত হয়।"
+    },
+    {
+      "id": 10,
+      "subject": "biology",
+      "text": "মানব দেহের কোন অঙ্গে হেনলির লুপ অবস্থিত?",
+      "options": {
+        "a": "পাকস্থলীতে",
+        "b": "ফুসফুসে",
+        "c": "হৃৎপিণ্ডে",
+        "d": "বৃক্কে"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "হেনলির লুপ (Loop of Henle) হলো বৃক্কের গঠনগত ও কার্যকরী একক নেফ্রনের অংশ, যা পানি ও লবণ পুনঃশোষণে ভূমিকা রাখে।"
+    },
+    {
+      "id": 11,
+      "subject": "biology",
+      "text": "কোনটি মলাস্কা (Mollusca) প্রাণীর বৈশিষ্ট্য নয়?",
+      "options": {
+        "a": "দেহ নরম, মাংসল",
+        "b": "দেহে খোলস থাকে",
+        "c": "পাতলা ম্যান্টল আবৃত দেহ",
+        "d": "দেহগহ্বর খুব বড়"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "মলাস্কা পর্বের প্রাণীর দেহ নরম ও মাংসল, পাতলা ম্যান্টল পর্দায় আবৃত এবং সাধারণত খোলসযুক্ত থাকে। এদের প্রকৃত দেহগহ্বর (সিলোম) খুব সংক্ষিপ্ত ও হিমোসিলে রূপান্তরিত, বড় নয়।"
+    },
+    {
+      "id": 12,
+      "subject": "biology",
+      "text": "আমিষ জাতীয় খাদ্য পরিপাককারী এনজাইম কোনটি?",
+      "options": {
+        "a": "অ্যামাইলেজ",
+        "b": "লাইপেজ",
+        "c": "সুক্রেজ",
+        "d": "ট্রিপসিন"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "ট্রিপসিন একটি আমিষ (প্রোটিন) পরিপাককারী এনজাইম। অ্যামাইলেজ ও সুক্রেজ শর্করা পরিপাককারী এবং লাইপেজ স্নেহ (লিপিড) পরিপাককারী এনজাইম।"
+    },
+    {
+      "id": 13,
+      "subject": "biology",
+      "text": "গ্লুকোজ গ্লাইকোজেনে রূপান্তরিত হওয়ার প্রক্রিয়াকে বলে?",
+      "options": {
+        "a": "গ্লুকোনিওজেনেসিস",
+        "b": "গ্লাইকোজেনোলাইসিস",
+        "c": "গ্লাইকোজেনেসিস",
+        "d": "লাইপোজেনেসিস"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "অতিরিক্ত গ্লুকোজ থেকে গ্লাইকোজেন তৈরির প্রক্রিয়াকে গ্লাইকোজেনেসিস বলে। গ্লাইকোজেন ভেঙে গ্লুকোজ তৈরি = গ্লাইকোজেনোলাইসিস; অ-শর্করা উৎস থেকে গ্লুকোজ তৈরি = গ্লুকোনিওজেনেসিস।"
+    },
+    {
+      "id": 14,
+      "subject": "biology",
+      "text": "ঊর্ধ্ববাহুর প্রথম অস্থিকে কি বলে?",
+      "options": {
+        "a": "হিউমেরাস",
+        "b": "রেডিয়াস-আলনা",
+        "c": "ফিমার",
+        "d": "টিবিয়া-ফিবুলা"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "ঊর্ধ্ববাহুর (উপরের হাতের) একমাত্র ও প্রথম অস্থি হলো হিউমেরাস। অগ্রবাহুতে থাকে রেডিয়াস ও আলনা; ঊরুতে থাকে ফিমার এবং জঙ্ঘায় থাকে টিবিয়া ও ফিবুলা।"
+    },
+    {
+      "id": 15,
+      "subject": "biology",
+      "text": "মানবদেহের নিউক্লিয়াসবিহীন কোষ কোনটি?",
+      "options": {
+        "a": "লোহিত রক্তকণিকা",
+        "b": "হৃদকোষ",
+        "c": "শ্বসনকোষ",
+        "d": "শ্বেত রক্তকণিকা"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "পরিণত মানব লোহিত রক্তকণিকা (RBC) নিউক্লিয়াসবিহীন, যাতে অধিক পরিমাণে হিমোগ্লোবিন ও অক্সিজেন বহন করা যায়। শ্বেত রক্তকণিকায় নিউক্লিয়াস থাকে।"
+    },
+    {
+      "id": 16,
+      "subject": "biology",
+      "text": "জাইগোট ও ভ্রূণের প্রাথমিক কোষগুলোকে বলা হয় ____ ।",
+      "options": {
+        "a": "আদি কোষ",
+        "b": "প্রকৃত কোষ",
+        "c": "স্টেম সেল",
+        "d": "জনন কোষ"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "জাইগোট ও ভ্রূণের প্রাথমিক অবিভেদিত কোষগুলোকে স্টেম সেল (Stem cell) বলে, যেগুলো বিভাজিত হয়ে দেহের যেকোনো বিশেষায়িত কোষ তৈরি করতে পারে।"
+    },
+    {
+      "id": 17,
+      "subject": "biology",
+      "text": "কোনগুলো stop codon?",
+      "options": {
+        "a": "UAA, UAG, UGA",
+        "b": "UUU, UUC, UUA",
+        "c": "UCU, UCC, UCA",
+        "d": "UGU, UGC, UGG"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "জেনেটিক কোডে তিনটি সমাপ্তি বা স্টপ কোডন হলো UAA, UAG এবং UGA। এগুলো কোনো অ্যামাইনো অ্যাসিড কোড না করে প্রোটিন সংশ্লেষণ বন্ধের নির্দেশ দেয়। সূচনা (start) কোডন হলো AUG।"
+    },
+    {
+      "id": 18,
+      "subject": "biology",
+      "text": "কোন প্লাস্টিড শ্বেতসার সঞ্চয় করে?",
+      "options": {
+        "a": "Chloroplast",
+        "b": "Xanthoplast",
+        "c": "Amyloplast",
+        "d": "Aleuroplast"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "অ্যামাইলোপ্লাস্ট (Amyloplast) শ্বেতসার বা স্টার্চ জাতীয় খাদ্য সঞ্চয় করে। ইলাইওপ্লাস্ট চর্বি/তেল এবং অ্যালিউরোপ্লাস্ট প্রোটিন সঞ্চয় করে।"
+    },
+    {
+      "id": 19,
+      "subject": "biology",
+      "text": "একটি কোষ পরবর্তী বিভাজন প্রক্রিয়ায় অংশগ্রহণ করবে কিনা সে সিদ্ধান্ত হয় কোন পর্যায়ে?",
+      "options": {
+        "a": "$\\text{G}_1$",
+        "b": "$\\text{S}$",
+        "c": "$\\text{G}_2$",
+        "d": "M-phase"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "কোষ চক্রের $\\text{G}_1$ দশায় (restriction point বা checkpoint-এ) সিদ্ধান্ত হয় যে কোষটি পরবর্তী বিভাজন প্রক্রিয়ায় ($\\text{S}$ দশায়) প্রবেশ করবে নাকি $\\text{G}_0$ দশায় বিশ্রামে থাকবে।"
+    },
+    {
+      "id": 20,
+      "subject": "biology",
+      "text": "ভাইরাসের ক্যাপসিড কী দ্বারা গঠিত?",
+      "options": {
+        "a": "Lipid",
+        "b": "Protein",
+        "c": "DNA",
+        "d": "DNA ও RNA"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ভাইরাসের নিউক্লিক অ্যাসিড (DNA বা RNA)-কে ঘিরে থাকা বাইরের প্রোটিন আবরণকে ক্যাপসিড (Capsid) বলে। ক্যাপসিডের ক্ষুদ্র এককগুলোকে ক্যাপসোমিয়ার বলে।"
+    },
+    {
+      "id": 21,
+      "subject": "biology",
+      "text": "ফায ভাইরাসের মাধ্যমে এক ব্যাকটেরিয়ার জিনোম অন্য ব্যাকটেরিয়াতে প্রবেশ করাকে বলা হয় ____ ।",
+      "options": {
+        "a": "transduction",
+        "b": "conjugation",
+        "c": "transmission",
+        "d": "transformation"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "ব্যাকটেরিওফায ভাইরাসের মাধ্যমে এক ব্যাকটেরিয়ার DNA অন্য ব্যাকটেরিয়ায় স্থানান্তরিত হওয়ার প্রক্রিয়াকে ট্রান্সডাকশন (Transduction) বলে। (মনে রাখুন: পরিবেশ থেকে সরাসরি DNA গ্রহণ = Transformation; কনজুগেশন নালীর মাধ্যমে = Conjugation)।"
+    },
+    {
+      "id": 22,
+      "subject": "biology",
+      "text": "কোন উদ্ভিদে স্পাইকলেট জাতীয় পুষ্পমঞ্জরী উপস্থিত?",
+      "options": {
+        "a": "Abelmoschus esculentus",
+        "b": "Gossypium herbaceum",
+        "c": "Datura metel",
+        "d": "Zea mays"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "একবীজপত্রী Poaceae গোত্রের উদ্ভিদে স্পাইকলেট (spikelet) ধরনের পুষ্পমঞ্জরী পাওয়া যায়। Zea mays (ভুট্টা) একটি Poaceae গোত্রের উদ্ভিদ।"
+    },
+    {
+      "id": 23,
+      "subject": "biology",
+      "text": "কুমড়ার কাণ্ডে কোন ধরনের ভাস্কুলার বান্ডল থাকে?",
+      "options": {
+        "a": "সমদ্বিপার্শ্বীয়",
+        "b": "মুক্ত সমপার্শ্বীয়",
+        "c": "অরীয়",
+        "d": "জাইলেম কেন্দ্রিক"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "কুমড়া জাতীয় উদ্ভিদের (Cucurbitaceae) কাণ্ডে সমদ্বিপার্শ্বীয় (Bicollateral) ভাস্কুলার বান্ডল থাকে—অর্থাৎ মাঝখানে জাইলেম এবং উভয় পাশে ক্যাম্বিয়ামসহ ফ্লোয়েম থাকে।"
+    },
+    {
+      "id": 24,
+      "subject": "biology",
+      "text": "ভাজক টিস্যু নয় কোনটি?",
+      "options": {
+        "a": "Protoderm",
+        "b": "Procambium",
+        "c": "Xylem tissue",
+        "d": "Ground meristem"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "Protoderm, Procambium এবং Ground meristem হলো প্রাইমারি ভাজক টিস্যু (মেরিস্টেম)। অন্যদিকে Xylem tissue হলো একটি জটিল স্থায়ী টিস্যু, ভাজক টিস্যু নয়।"
+    },
+    {
+      "id": 25,
+      "subject": "biology",
+      "text": "কোন আলোতে সালোকসংশ্লেষণ বেশি হয়?",
+      "options": {
+        "a": "কমলা (Orange)",
+        "b": "আসমানী (Blue)",
+        "c": "বেগুনি (Violet)",
+        "d": "লাল (Red)"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "সালোকসংশ্লেষণের সময় নীল ও লাল আলো বেশি ব্যবহৃত হলেও একক আলো হিসেবে লাল (Red) আলোতে সালোকসংশ্লেষণের হার সবচেয়ে বেশি হয়।"
+    },
+    {
+      "id": 26,
+      "subject": "biology",
+      "text": "এক অণু গ্লুকোজ তৈরি করতে কতটি $\\text{ATP}$ ও $\\text{NADPH + H}^+$ প্রয়োজন হয়?",
+      "options": {
+        "a": "১২টি ATP ও ৬টি $\\text{NADPH + H}^+$",
+        "b": "৬টি ATP ও ১২টি $\\text{NADPH + H}^+$",
+        "c": "১৮টি ATP ও ১২টি $\\text{NADPH + H}^+$",
+        "d": "১২টি ATP ও ১৮টি $\\text{NADPH + H}^+$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ক্যালভিন চক্র ($\\text{C}_3$) একবার ঘুরলে ১ অণু $\\text{CO}_2$ বিজারণে ৩টি $\\text{ATP}$ ও ২টি $\\text{NADPH + H}^+$ লাগে। ১ অণু গ্লুকোজ ($6\\text{C}$) তৈরিতে চক্রটি ৬ বার ঘুরে, তাই মোট $6\\times 3 = 18$টি $\\text{ATP}$ ও $6\\times 2 = 12$টি $\\text{NADPH + H}^+$ প্রয়োজন হয়।"
+    },
+    {
+      "id": 27,
+      "subject": "biology",
+      "text": "ক্র্যাঞ্জ অ্যানাটমি কোন উদ্ভিদে আছে?",
+      "options": {
+        "a": "ইক্ষু (Sugarcane)",
+        "b": "ধান (Rice)",
+        "c": "পাট (Jute)",
+        "d": "আম (Mango)"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\text{C}_4$ উদ্ভিদের পাতায় ক্র্যাঞ্জ অ্যানাটমি (Kranz anatomy) বিদ্যমান। যেমন: ইক্ষু (আখ), ভুট্টা, গিনি ঘাস ও মুথা ঘাস। ধান, পাট ও আম $\\text{C}_3$ উদ্ভিদ।"
+    },
+    {
+      "id": 28,
+      "subject": "biology",
+      "text": "সুপার রাইসে কোন উপাদান দুটি সংযুক্ত করা হয়েছে?",
+      "options": {
+        "a": "Carotene ও Vit-B",
+        "b": "Carotene ও Iron",
+        "c": "Vit-B ও Iron",
+        "d": "Carotene ও Vit-C"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "জিন প্রকৌশলের মাধ্যমে তৈরি সুপার রাইসে (উন্নত গোল্ডেন রাইস) ভিটামিন-এ এর পূর্বসূরি বিটা-ক্যারোটিন (Carotene) এবং আয়রন (Iron) জিন সংযুক্ত করা হয়েছে।"
+    },
+    {
+      "id": 29,
+      "subject": "biology",
+      "text": "Ti প্লাজমিড কোন ব্যাকটেরিয়াতে পাওয়া যায়?",
+      "options": {
+        "a": "E. coli",
+        "b": "Agrobacterium",
+        "c": "Bacillus",
+        "d": "Pseudomonas"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "Ti (Tumor inducing) প্লাজমিড পাওয়া যায় মাটির ব্যাকটেরিয়া Agrobacterium tumefaciens-এ। এটি উদ্ভিদের জিন প্রকৌশলে বাহক (vector) হিসেবে ব্যাপকভাবে ব্যবহৃত হয়।"
+    },
+    {
+      "id": 30,
+      "subject": "biology",
+      "text": "DNA অণু কর্তনের আণবিক কাঁচি (Molecular scissors) কোনটি?",
+      "options": {
+        "a": "Ligase enzyme",
+        "b": "Amylase enzyme",
+        "c": "Protease enzyme",
+        "d": "Restriction enzyme"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "Restriction enzyme (রেস্ট্রিকশন এন্ডোনিউক্লিয়েজ) DNA অণুকে নির্দিষ্ট সিকোয়েন্সে কাটে বলে একে আণবিক কাঁচি (Molecular scissors) বলা হয়। Ligase কাটা DNA অংশ জোড়া লাগায় (আণবিক আঠা)।"
+    },
+    {
+      "id": 31,
+      "subject": "physics",
+      "text": "$\\vec{A}$ ও $\\vec{B}$ ভেক্টরের মান যথাক্রমে $7$ ও $5$ একক। যদি $\\vec{A} \\cdot \\vec{B} = 0$ হয়, তবে $\\vec{A}$ ও $\\vec{B}$ ভেক্টরের মধ্যে কোণ কত?",
+      "options": {
+        "a": "$0^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$180^\\circ$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta = 0$। যেহেতু $A = 7 \\ne 0$ এবং $B = 5 \\ne 0$, তাই $\\cos\\theta = 0 \\Rightarrow \\theta = 90^\\circ$।"
+    },
+    {
+      "id": 32,
+      "subject": "physics",
+      "text": "ঘাত (impulse) এর মাত্রা কোনটি?",
+      "options": {
+        "a": "$\\text{MLT}$",
+        "b": "$\\text{MLT}^{-1}$",
+        "c": "$\\text{ML}^{-1}\\text{T}^{-1}$",
+        "d": "$\\text{ML}^{-1}\\text{T}^{-2}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "বলের ঘাত $J = Ft = m(v - u)$ (ভরবেগের পরিবর্তনের সমান)। অতএব $[J] = [\\text{M}][\\text{LT}^{-1}] = [\\text{MLT}^{-1}]$।"
+    },
+    {
+      "id": 33,
+      "subject": "physics",
+      "text": "একটি উত্তল লেন্সের ফোকাস দৈর্ঘ্য $15\\text{ cm}$। একটি বস্তুকে লেন্স থেকে $15\\text{ cm}$ দূরে স্থাপন করা হলে বস্তুটির প্রতিবিম্বের অবস্থান কত দূরে হবে?",
+      "options": {
+        "a": "$15\\text{ cm}$",
+        "b": "$20\\text{ cm}$",
+        "c": "$30\\text{ cm}$",
+        "d": "অসীম"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d4_q33_lens.svg",
+      "explanation": "উত্তল লেন্সে $f = +15\\text{ cm}$ এবং $u = 15\\text{ cm}$। লেন্সের সূত্র $\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{f} \\Rightarrow \\frac{1}{v} = \\frac{1}{15} - \\frac{1}{15} = 0 \\Rightarrow v = \\infty$ (অসীম)।"
+    },
+    {
+      "id": 34,
+      "subject": "physics",
+      "text": "$v$ ধ্রুব বেগে $B$ চৌম্বকক্ষেত্রের সমান্তরালে গতিশীল $q$ আধানের উপর প্রদত্ত বল-",
+      "options": {
+        "a": "$0$",
+        "b": "$qvB$",
+        "c": "$\\frac{qv}{B}$",
+        "d": "$qB$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "চৌম্বক বল $F = qvB\\sin\\theta$। বেগ চৌম্বকক্ষেত্রের সমান্তরাল হলে $\\theta = 0^\\circ$ বা $180^\\circ$, ফলে $\\sin\\theta = 0 \\Rightarrow F = 0\\text{ N}$।"
+    },
+    {
+      "id": 35,
+      "subject": "physics",
+      "text": "বৃত্তাকার পথে ভ্রমণকারী একটি বস্তু $\\pi$ সেকেন্ডে একটি পূর্ণ ঘূর্ণন সম্পন্ন করে। বৃত্তটির ব্যাস $20\\text{ m}$ হলে বস্তুটির দ্রুতি কত?",
+      "options": {
+        "a": "$10\\text{ ms}^{-1}$",
+        "b": "$20\\text{ ms}^{-1}$",
+        "c": "$40\\text{ ms}^{-1}$",
+        "d": "$\\pi\\text{ ms}^{-1}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ব্যাস $2r = 20\\text{ m} \\Rightarrow r = 10\\text{ m}$, পর্যায়কাল $T = \\pi\\text{ s}$। দ্রুতি $v = \\frac{2\\pi r}{T} = \\frac{2\\pi \\times 10}{\\pi} = 20\\text{ ms}^{-1}$।"
+    },
+    {
+      "id": 36,
+      "subject": "physics",
+      "text": "শক্তির সমতুল্য হিসেবে একটি ইলেকট্রনের স্থির ভর প্রায়-",
+      "options": {
+        "a": "$0.51\\text{ MeV}$",
+        "b": "$0.51\\text{ eV}$",
+        "c": "$1.6 \\times 10^{-19}\\text{ MeV}$",
+        "d": "$1.6 \\times 10^{-19}\\text{ eV}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$E = m_e c^2 = 9.1 \\times 10^{-31} \\times (3 \\times 10^8)^2 = 8.19 \\times 10^{-14}\\text{ J} = \\frac{8.19 \\times 10^{-14}}{1.6 \\times 10^{-13}}\\text{ MeV} \\approx 0.51\\text{ MeV}$।"
+    },
+    {
+      "id": 37,
+      "subject": "physics",
+      "text": "ধনাত্মক ও শূন্য কাজের জন্য বল ও সরণের মধ্যবর্তী কোণ $\\theta$ যথাক্রমে:",
+      "options": {
+        "a": "$\\theta = 90^\\circ,\\; \\theta < 90^\\circ$",
+        "b": "$\\theta < 90^\\circ,\\; \\theta = 90^\\circ$",
+        "c": "$\\theta > 90^\\circ,\\; \\theta < 90^\\circ$",
+        "d": "$\\theta < 90^\\circ,\\; \\theta < 90^\\circ$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "কাজ $W = Fs\\cos\\theta$। ধনাত্মক কাজের জন্য $\\cos\\theta > 0 \\Rightarrow \\theta < 90^\\circ$ এবং শূন্য কাজের জন্য $\\cos\\theta = 0 \\Rightarrow \\theta = 90^\\circ$। (ঋণাত্মক কাজের জন্য $\\theta > 90^\\circ$)।"
+    },
+    {
+      "id": 38,
+      "subject": "physics",
+      "text": "একমুখী তড়িৎ প্রবাহের কম্পাঙ্ক-",
+      "options": {
+        "a": "$100\\text{ Hz}$",
+        "b": "$60\\text{ Hz}$",
+        "c": "$0\\text{ Hz}$",
+        "d": "$50\\text{ Hz}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "একমুখী তড়িৎ প্রবাহ (DC) দিক পরিবর্তন করে না, তাই এর কম্পাঙ্ক $0\\text{ Hz}$। (বাংলাদেশে পরিবর্তী প্রবাহ বা AC-এর কম্পাঙ্ক $50\\text{ Hz}$)।"
+    },
+    {
+      "id": 39,
+      "subject": "physics",
+      "text": "একটি কণার উপর $\\vec{F} = (3\\hat{i} - 5\\hat{j} + 7\\hat{k})\\text{ N}$ বল প্রয়োগ করায় কণাটি $Z$ অক্ষ বরাবর $9\\text{ m}$ সরে গেল। কণাটির উপর কৃত কাজের পরিমাণ কত?",
+      "options": {
+        "a": "$27\\text{ J}$",
+        "b": "$45\\text{ J}$",
+        "c": "$63\\text{ J}$",
+        "d": "$72\\text{ J}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "সরণ $\\vec{S} = 9\\hat{k}\\text{ m}$। অতএব কাজ $W = \\vec{F} \\cdot \\vec{S} = (3\\hat{i} - 5\\hat{j} + 7\\hat{k}) \\cdot (9\\hat{k}) = 7 \\times 9 = 63\\text{ J}$।"
+    },
+    {
+      "id": 40,
+      "subject": "physics",
+      "text": "নিচের কোনটির গতিশক্তি সবচেয়ে বেশি?",
+      "options": {
+        "a": "ভর $4\\text{ kg}$ ও বেগ $5\\text{ ms}^{-1}$",
+        "b": "ভর $2\\text{ kg}$ ও বেগ $6\\text{ ms}^{-1}$",
+        "c": "ভর $3\\text{ kg}$ ও বেগ $6\\text{ ms}^{-1}$",
+        "d": "ভর $5\\text{ kg}$ ও বেগ $4\\text{ ms}^{-1}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$K = \\frac{1}{2}mv^2$ অনুযায়ী: (a) $\\frac{1}{2}(4)(25) = 50\\text{ J}$; (b) $\\frac{1}{2}(2)(36) = 36\\text{ J}$; (c) $\\frac{1}{2}(3)(36) = 54\\text{ J}$ (সর্বাধিক); (d) $\\frac{1}{2}(5)(16) = 40\\text{ J}$।"
+    },
+    {
+      "id": 41,
+      "subject": "physics",
+      "text": "ইলেকট্রন ভোল্ট কোন রাশির একক?",
+      "options": {
+        "a": "আধান",
+        "b": "প্রাবল্য",
+        "c": "কাজ",
+        "d": "প্রবাহ"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ইলেকট্রন ভোল্ট ($\\text{eV}$) কাজ বা শক্তির একক। $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$।"
+    },
+    {
+      "id": 42,
+      "subject": "physics",
+      "text": "কোনো স্থানে দুটি সরল দোলকের দোলনকালের অনুপাত $2 : 3$ হলে, এদের কার্যকর দৈর্ঘ্যের অনুপাত-",
+      "options": {
+        "a": "$2 : 3$",
+        "b": "$3 : 2$",
+        "c": "$4 : 9$",
+        "d": "$9 : 4$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$T \\propto \\sqrt{L} \\Rightarrow \\frac{L_1}{L_2} = \\left(\\frac{T_1}{T_2}\\right)^2 = \\left(\\frac{2}{3}\\right)^2 = \\frac{4}{9}$ বা $4 : 9$।"
+    },
+    {
+      "id": 43,
+      "subject": "physics",
+      "text": "আপেক্ষিক আর্দ্রতা $R$, শিশিরাঙ্কে সম্পৃক্ত জলীয় বাষ্পের চাপ $F$ ও বায়ুর তাপমাত্রায় সম্পৃক্ত জলীয় বাষ্পের চাপ $f$ দ্বারা প্রকাশ করা হলে:",
+      "options": {
+        "a": "$R = \\frac{F}{f} \\times 100\\%$",
+        "b": "$R = \\frac{F^2}{f}$",
+        "c": "$R = \\frac{f}{F} \\times 100\\%$",
+        "d": "$R = \\frac{f^2}{F}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "আপেক্ষিক আর্দ্রতা $R = \\frac{\\text{শিশিরাঙ্কে সম্পৃক্ত বাষ্পচাপ}}{\\text{বায়ুর তাপমাত্রায় সম্পৃক্ত বাষ্পচাপ}} \\times 100\\%$। এই প্রশ্নে প্রতীক উল্টে দেওয়া হয়েছে ($F$ = শিশিরাঙ্কে, $f$ = বায়ুর তাপমাত্রায়), তাই $R = \\frac{F}{f} \\times 100\\%$ অর্থাৎ সঠিক উত্তর (a)। (দ্রষ্টব্য: প্রদত্ত স্ক্যানের লাল দাগে (c) চিহ্নিত ছিল যা প্রচলিত প্রতীকের জন্য প্রযোজ্য)।"
+    },
+    {
+      "id": 44,
+      "subject": "physics",
+      "text": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "$1\\text{ Bq} = 2.7 \\times 10^{-11}\\text{ Ci}$",
+        "b": "$1\\text{ Ci} = 3.7 \\times 10^{11}\\text{ Bq}$",
+        "c": "$1\\text{ Bq} = 3.7 \\times 10^{-11}\\text{ Ci}$",
+        "d": "$1\\text{ Ci} = 3.7 \\times 10^9\\text{ Bq}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "তেজস্ক্রিয়তার এককের সম্পর্ক: $1\\text{ Ci} = 3.7 \\times 10^{10}\\text{ Bq}$। অতএব $1\\text{ Bq} = \\frac{1}{3.7 \\times 10^{10}}\\text{ Ci} \\approx 2.7 \\times 10^{-11}\\text{ Ci}$।"
+    },
+    {
+      "id": 45,
+      "subject": "physics",
+      "text": "একটি তরঙ্গের দুটি বিন্দুর মধ্যে দশা পার্থক্য $\\frac{3\\pi}{2}$ হলে, বিন্দুদ্বয়ের মধ্যে পথ পার্থক্য কত?",
+      "options": {
+        "a": "$\\frac{\\lambda}{4}$",
+        "b": "$\\frac{3\\lambda}{4}$",
+        "c": "$\\frac{\\lambda}{2}$",
+        "d": "$\\frac{5\\lambda}{4}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d4_q45_wave.svg",
+      "explanation": "পথ পার্থক্য $\\Delta x = \\frac{\\lambda}{2\\pi} \\times \\Delta\\phi = \\frac{\\lambda}{2\\pi} \\times \\frac{3\\pi}{2} = \\frac{3\\lambda}{4}$।"
+    },
+    {
+      "id": 46,
+      "subject": "physics",
+      "text": "গ্যাসের অণুগুলোর মূল গড় বর্গবেগ $V_{\\text{rms}}$ ও পরমতাপমাত্রা $T$ হলে নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "$V_{\\text{rms}} \\propto \\sqrt{T}$",
+        "b": "$V_{\\text{rms}} \\propto T$",
+        "c": "$V_{\\text{rms}} \\propto \\frac{1}{T}$",
+        "d": "$V_{\\text{rms}} \\propto \\frac{1}{\\sqrt{T}}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$V_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$। নির্দিষ্ট গ্যাসের জন্য $R, M$ ধ্রুবক হওয়ায় $V_{\\text{rms}} \\propto \\sqrt{T}$।"
+    },
+    {
+      "id": 47,
+      "subject": "physics",
+      "text": "রৈখিক বেগ ও কৌণিক বেগের মধ্যে সম্পর্ক-",
+      "options": {
+        "a": "$\\vec{\\omega} = \\vec{v} \\times \\vec{r}$",
+        "b": "$\\vec{\\omega} = \\vec{v} \\cdot \\vec{r}$",
+        "c": "$\\vec{v} = \\vec{\\omega} \\times \\vec{p}$",
+        "d": "$\\vec{v} = \\vec{\\omega} \\times \\vec{r}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "বৃত্তাকার পথে ঘূর্ণায়মান কণার রৈখিক বেগ ($\\vec{v}$), কৌণিক বেগ ($\\vec{\\omega}$) ও অবস্থান ভেক্টর ($\\vec{r}$)-এর ভেক্টর সম্পর্ক হলো $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$। (ক্রম গুরুত্বপূর্ণ: $\\vec{r} \\times \\vec{\\omega} = -\\vec{v}$)।"
+    },
+    {
+      "id": 48,
+      "subject": "physics",
+      "text": "$R$ ও $2R$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণরত দুটি কৃত্রিম উপগ্রহের পর্যায়কালের অনুপাত-",
+      "options": {
+        "a": "$1 : \\sqrt{8}$",
+        "b": "$1 : 8$",
+        "c": "$1 : \\sqrt{2}$",
+        "d": "$1 : 2$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "কেপলারের ৩য় সূত্র অনুযায়ী $T^2 \\propto r^3 \\Rightarrow \\left(\\frac{T_1}{T_2}\\right)^2 = \\left(\\frac{R}{2R}\\right)^3 = \\frac{1}{8} \\Rightarrow \\frac{T_1}{T_2} = \\frac{1}{\\sqrt{8}}$ বা $1 : \\sqrt{8}$।"
+    },
+    {
+      "id": 49,
+      "subject": "physics",
+      "text": "নীচের কোন রশ্মির কম্পাঙ্ক সবচেয়ে বেশি?",
+      "options": {
+        "a": "এক্স রশ্মি",
+        "b": "অতিবেগুনি রশ্মি",
+        "c": "গামা রশ্মি",
+        "d": "অবলোহিত রশ্মি"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "গামা ($\\gamma$) রশ্মির তরঙ্গদৈর্ঘ্য সবচেয়ে কম হওয়ায় এর কম্পাঙ্ক ($f = c/\\lambda$) এবং শক্তি ($E = hf$) তড়িৎচুম্বকীয় বর্ণালিতে সবচেয়ে বেশি।"
+    },
+    {
+      "id": 50,
+      "subject": "physics",
+      "text": "নিউক্লিয়াসের ব্যাসার্ধ ও ভর সংখ্যার মধ্যে সম্পর্ক-",
+      "options": {
+        "a": "$R \\propto A^{-1/3}$",
+        "b": "$R \\propto A^{1/3}$",
+        "c": "$R \\propto A^{-1/2}$",
+        "d": "$R \\propto A^{1/2}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "নিউক্লিয়াসের ব্যাসার্ধ $R = R_0 A^{1/3}$, যেখানে $R_0 \\approx 1.2 \\times 10^{-15}\\text{ m}$। তাই $R \\propto A^{1/3}$।"
+    },
+    {
+      "id": 51,
+      "subject": "chemistry",
+      "text": "নিচের কোন উপস্তরটির শক্তি সবচেয়ে বেশি?",
+      "options": {
+        "a": "$5p$",
+        "b": "$4d$",
+        "c": "$6s$",
+        "d": "$4f$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "আউফবাউ $(n + l)$ নিয়ম অনুযায়ী: $5p = 5+1 = 6$, $4d = 4+2 = 6$, $6s = 6+0 = 6$ এবং $4f = 4+3 = 7$। $(n+l)$ এর মান সর্বোচ্চ হওয়ায় $4f$ উপস্তরের শক্তি সবচেয়ে বেশি।"
+    },
+    {
+      "id": 52,
+      "subject": "chemistry",
+      "text": "হ্যালোজেন সমূহের ইলেকট্রন আসক্তির সঠিক ক্রম কোনটি?",
+      "options": {
+        "a": "$\\text{F} < \\text{Cl} > \\text{Br} > \\text{I}$",
+        "b": "$\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$",
+        "c": "$\\text{F} > \\text{Cl} < \\text{Br} > \\text{I}$",
+        "d": "$\\text{F} < \\text{Cl} < \\text{Br} < \\text{I}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "ফ্লোরিনের ($\\text{F}$) আকার অতি ক্ষুদ্র হওয়ায় এর $2p$ অরবিটালে ইলেকট্রন মেঘের ঘনত্ব বেশি থাকে এবং আগত ইলেকট্রন বিকর্ষিত হয়। ফলে সঠিক ক্রম হলো $\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$, যা অপশন (a)-তে ($\\text{F} < \\text{Cl} > \\text{Br} > \\text{I}$) সঠিকভাবে প্রকাশিত।"
+    },
+    {
+      "id": 53,
+      "subject": "chemistry",
+      "text": "বাফার দ্রবণ হলো:",
+      "options": {
+        "a": "$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONa}$",
+        "b": "$\\text{NaOH} + \\text{Na}_2\\text{CO}_3$",
+        "c": "$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONH}_4$",
+        "d": "$\\text{KOH} + \\text{Na}_2\\text{CO}_3$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "দুর্বল এসিড ও সবল ক্ষারের সাথে তার লবণের মিশ্রণ একটি অম্লীয় বাফার দ্রবণ তৈরি করে। এখানে $\\text{CH}_3\\text{COOH}$ দুর্বল এসিড এবং $\\text{CH}_3\\text{COONa}$ এর লবণ।"
+    },
+    {
+      "id": 54,
+      "subject": "chemistry",
+      "text": "প্রাইমারী স্ট্যান্ডার্ড পদার্থ-",
+      "options": {
+        "a": "$\\text{H}_2\\text{C}_2\\text{O}_4$",
+        "b": "$\\text{HCl}$",
+        "c": "$\\text{NaOH}$",
+        "d": "$\\text{KMnO}_4$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "অক্সালিক এসিড ($\\text{H}_2\\text{C}_2\\text{O}_4$) বিশুদ্ধ, শুষ্ক অবস্থায় স্থায়ী ও বায়ুতে অপরিবর্তিত থাকে বলে এটি প্রাইমারি স্ট্যান্ডার্ড পদার্থ। $\\text{HCl, NaOH, KMnO}_4$ হলো সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ।"
+    },
+    {
+      "id": 55,
+      "subject": "chemistry",
+      "text": "কোন যৌগটি অধিক অম্লীয়?",
+      "options": {
+        "a": "$\\text{CH}_3-\\text{CH}_3$",
+        "b": "$\\text{CH}\\equiv\\text{CH}$",
+        "c": "$\\text{CH}_2=\\text{CH}_2$",
+        "d": "$\\text{CH}_3\\text{CH}=\\text{CH}_2$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "অ্যালকাইন-1 ($\\text{CH}\\equiv\\text{CH}$) অধিক অম্লীয়। এর প্রান্তীয় কার্বন $sp$ সংকরায়িত হওয়ায় $s$-বৈশিষ্ট্য $50\\%$ (ইথিনে $33\\%$, ইথেনে $25\\%$)। $s$-বৈশিষ্ট্য বেশি হলে তড়িৎ ঋণাত্মকতা বাড়ে এবং $\\text{H}^+$ দান সহজতর হয়।"
+    },
+    {
+      "id": 56,
+      "subject": "chemistry",
+      "text": "আদর্শ গ্যাসের সমীকরণ হলো:",
+      "options": {
+        "a": "$PV = nRT$",
+        "b": "$PV = \\frac{1}{3}mNC^2$",
+        "c": "$PV = RT$",
+        "d": "$P_1V_1 = P_2V_2$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$n$ মোল আদর্শ গ্যাসের অবস্থার সাধারণ সমীকরণ হলো $PV = nRT$। ($PV = \\frac{1}{3}mNC^2$ গ্যাসের গতীয় সমীকরণ এবং $P_1V_1 = P_2V_2$ বয়েলের সূত্র)।"
+    },
+    {
+      "id": 57,
+      "subject": "chemistry",
+      "text": "অলিফিনিক দ্বি-বন্ধন বিদ্যমান-",
+      "options": {
+        "a": "চর্বি",
+        "b": "তেল",
+        "c": "সাবান",
+        "d": "কার্বলিক এসিড"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "তেল (Oil) হলো অসম্পৃক্ত ফ্যাটি এসিডের ট্রাইগ্লিসারাইড, যাতে অলিফিনিক কার্বন-কার্বন দ্বি-বন্ধন ($\\text{C}=\\text{C}$) বিদ্যমান থাকে। চর্বি সাধারণত সম্পৃক্ত।"
+    },
+    {
+      "id": 58,
+      "subject": "chemistry",
+      "text": "কোন অবস্থাকে STP বলে?",
+      "options": {
+        "a": "$0^\\circ\\text{C},\\; 760\\text{ cm}$",
+        "b": "$273\\text{ K}$",
+        "c": "$0\\text{ K},\\; 760\\text{ cm}$",
+        "d": "$0^\\circ\\text{C},\\; 76\\text{ cm}$ পারদ"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "আদর্শ তাপমাত্রা ও চাপ (STP): তাপমাত্রা $0^\\circ\\text{C}$ ($273\\text{ K}$) এবং চাপ $1\\text{ atm} = 760\\text{ mm Hg} = 76\\text{ cm Hg}$ (পারদ স্তম্ভের উচ্চতা)।"
+    },
+    {
+      "id": 59,
+      "subject": "chemistry",
+      "text": "Hoffman degradation বিক্রিয়ার প্রধান উৎপাদটির নাম কী?",
+      "options": {
+        "a": "$\\text{R-CONH}_2$",
+        "b": "$\\text{R-COCl}$",
+        "c": "$\\text{R-NH}_2$",
+        "d": "$\\text{R-COBr}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "হফম্যান ক্ষুদ্রাংশকরণ (Hoffman degradation) বিক্রিয়ায় অ্যামাইড থেকে একটি কার্বন কম বিশিষ্ট প্রাইমারি অ্যামিন ($\\text{R-NH}_2$) উৎপন্ন হয়: $\\text{R-CONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\xrightarrow{\\Delta} \\text{R-NH}_2 + \\text{Na}_2\\text{CO}_3 + 2\\text{NaBr} + 2\\text{H}_2\\text{O}$।"
+    },
+    {
+      "id": 60,
+      "subject": "chemistry",
+      "text": "নিচের কোনটি অবস্থান্তর মৌল-",
+      "options": {
+        "a": "$\\text{Na}$",
+        "b": "$\\text{Ne}$",
+        "c": "$\\text{Rb}$",
+        "d": "$\\text{Ni}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "নিকেল ($\\text{Ni}$, পারমাণবিক সংখ্যা 28) একটি অবস্থান্তর মৌল, কারণ এর স্থায়ী আয়নে ($\\text{Ni}^{2+}: [\\text{Ar}]3d^8$) আংশিকভাবে পূর্ণ $d$-অরবিটাল থাকে। $\\text{Na, Rb}$ ক্ষার ধাতু ও $\\text{Ne}$ নিষ্ক্রিয় গ্যাস।"
+    },
+    {
+      "id": 61,
+      "subject": "chemistry",
+      "text": "নিচের কোন যৌগটি একটি জটিল যৌগ?",
+      "options": {
+        "a": "$\\text{CH}_3\\text{COCl}$",
+        "b": "$\\text{Ca(OCl)Cl}$",
+        "c": "$\\text{Ag(NH}_3)_2\\text{Cl}$",
+        "d": "$(\\text{CH}_3\\text{CO})_2\\text{O}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$[\\text{Ag(NH}_3)_2]\\text{Cl}$ (ডাইঅ্যামিন সিলভার(I) ক্লোরাইড) একটি জটিল যৌগ (সন্নিবেশ যৌগ), যাতে কেন্দ্রীয় $\\text{Ag}^+$ আয়নের সাথে দুটি $\\text{NH}_3$ লিগ্যান্ড সন্নিবেশ বন্ধনে যুক্ত।"
+    },
+    {
+      "id": 62,
+      "subject": "chemistry",
+      "text": "নিচের কোন ইলেকট্রন বিন্যাসের ক্ষেত্রে তড়িৎ ঋণাত্মকতা সবচেয়ে বেশি?",
+      "options": {
+        "a": "$ns^2np^4$",
+        "b": "$ns^2np^6$",
+        "c": "$ns^2np^5$",
+        "d": "$ns^2np^3$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$ns^2np^5$ হলো গ্রুপ-১৭ (হ্যালোজেন) মৌলগুলোর সর্ববহিস্থ স্তরের ইলেকট্রন বিন্যাস। অষ্টক পূর্ণ করতে এদের মাত্র ১টি ইলেকট্রন প্রয়োজন হয় বলে তড়িৎ ঋণাত্মকতা সর্বাধিক।"
+    },
+    {
+      "id": 63,
+      "subject": "chemistry",
+      "text": "$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ সাম্যাবস্থা বিক্রিয়াটির ক্ষেত্রে $K_c$ এর একক কোনটি?",
+      "options": {
+        "a": "$\\text{mol}^{-2}\\text{L}^2$",
+        "b": "$\\text{mol}^{-1}\\text{L}^2$",
+        "c": "$\\text{mol}^2\\text{L}^{-2}$",
+        "d": "$\\text{mol}^2\\text{L}^{-1}$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "$K_c$-এর একক $= (\\text{mol L}^{-1})^{\\Delta n}$। এখানে $\\Delta n = 2 - (1 + 3) = -2$। অতএব $K_c$-এর একক $= (\\text{mol L}^{-1})^{-2} = \\text{mol}^{-2}\\text{L}^2$।"
+    },
+    {
+      "id": 64,
+      "subject": "chemistry",
+      "text": "নিচে উল্লেখিত বায়ুদূষণকারী গ্যাস সমূহের মধ্যে কোনটিকে নীরব ঘাতক বলা হয়?",
+      "options": {
+        "a": "$\\text{NO}$",
+        "b": "$\\text{SO}_2$",
+        "c": "$\\text{CO}$",
+        "d": "$\\text{PANs}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "কার্বন মনোক্সাইড ($\\text{CO}$) বর্ণহীন, গন্ধহীন ও বিষাক্ত গ্যাস। এটি হিমোগ্লোবিনের সাথে যুক্ত হয়ে কার্বক্সিহিমোগ্লোবিন গঠন করে রক্তে অক্সিজেন পরিবহন বন্ধ করে দেয়; তাই একে 'নীরব ঘাতক' (Silent killer) বলা হয়।"
+    },
+    {
+      "id": 65,
+      "subject": "chemistry",
+      "text": "গ্লুকোজের আলোক সমানুর সংখ্যা কত?",
+      "options": {
+        "a": "$16$",
+        "b": "$12$",
+        "c": "$8$",
+        "d": "$4$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "অপ্রতিসম কার্বন ($n$) বিশিষ্ট যৌগের আলোক সমানুর সংখ্যা $= 2^n$। গ্লুকোজের মুক্ত শিকল গঠনে $4$টি কাইরাল কার্বন ($n = 4$) আছে, তাই আলোক সমানুর সংখ্যা $= 2^4 = 16$।"
+    },
+    {
+      "id": 66,
+      "subject": "chemistry",
+      "text": "এস্টার এর সাধারণ সংকেত-",
+      "options": {
+        "a": "$\\text{R-COOH}$",
+        "b": "$\\text{R-COOR}'$",
+        "c": "$\\text{R-CHO}$",
+        "d": "$\\text{R-CO-R}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "এস্টারের কার্যকরী মূলক $-\\text{COOR}'$। অন্যদিকে $\\text{R-COOH}$ = কার্বক্সিলিক এসিড, $\\text{R-CHO}$ = অ্যালডিহাইড এবং $\\text{R-CO-R}$ = কিটোন।"
+    },
+    {
+      "id": 67,
+      "subject": "chemistry",
+      "text": "সোডিয়াম বেনজয়েটকে সোডালাইম যোগে উত্তপ্ত করলে কী উৎপন্ন হয়?",
+      "options": {
+        "a": "ফেনল",
+        "b": "টলুইন",
+        "c": "বেনজিন",
+        "d": "বেনজয়িক এসিড"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ডিকার্বক্সিলেশন বিক্রিয়ায় সোডিয়াম বেনজয়েটকে সোডালাইম ($\\text{NaOH} + \\text{CaO}$) সহ উত্তপ্ত করলে বেনজিন ($\\text{C}_6\\text{H}_6$) ও $\\text{Na}_2\\text{CO}_3$ উৎপন্ন হয়।"
+    },
+    {
+      "id": 68,
+      "subject": "chemistry",
+      "text": "কোন যৌগটি $sp^2$ সংকরায়ন (হাইব্রিডাইজেশন) প্রদর্শন করে?",
+      "options": {
+        "a": "$\\text{CH}_4$",
+        "b": "$\\text{C}_2\\text{H}_4$",
+        "c": "$\\text{C}_2\\text{H}_6$",
+        "d": "$\\text{C}_2\\text{H}_2$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ইথিন ($\\text{CH}_2=\\text{CH}_2$ বা $\\text{C}_2\\text{H}_4$)-এ প্রতিটি কার্বন দ্বি-বন্ধনে যুক্ত থাকায় এতে $sp^2$ সংকরায়ন ঘটে। $\\text{CH}_4$ ও $\\text{C}_2\\text{H}_6$-এ $sp^3$ এবং $\\text{C}_2\\text{H}_2$-এ $sp$ সংকরায়ন হয়।"
+    },
+    {
+      "id": 69,
+      "subject": "chemistry",
+      "text": "জৈব যৌগের উপাদানগুলো হচ্ছে-",
+      "options": {
+        "a": "C, N, O, F",
+        "b": "C, H, O, N, P, S",
+        "c": "H, O, N, I",
+        "d": "Na, Cl, O"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "জৈব যৌগের প্রধান উপাদান কার্বন (C) ও হাইড্রোজেন (H)। এছাড়া অক্সিজেন (O), নাইট্রোজেন (N), ফসফরাস (P) ও সালফার (S) জৈব অণুতে (যেমন প্রোটিন, DNA) থাকে।"
+    },
+    {
+      "id": 70,
+      "subject": "chemistry",
+      "text": "পানিকে জীবাণুমুক্ত করতে কী ব্যবহৃত হয়?",
+      "options": {
+        "a": "$\\text{Ca(OCl)Cl}$",
+        "b": "$\\text{CO}_2$",
+        "c": "$\\text{SO}_2$",
+        "d": "$\\text{NO}_2$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "ব্লিচিং পাউডার ($\\text{Ca(OCl)Cl}$) পানির সাথে বিক্রিয়ায় জাইমান অক্সিজেন ও ক্লোরিন উৎপন্ন করে পানির জীবাণু ধ্বংস করে।"
+    },
+    {
+      "id": 71,
+      "subject": "math",
+      "text": "$\\lim_{x \\to 0} x^{x^k}$ এর মান:",
+      "options": {
+        "a": "$0$",
+        "b": "$-1$",
+        "c": "$1$",
+        "d": "$-\\frac{1}{k}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ধরি $y = \\lim_{x \\to 0^+} x^{x^k}$। তাহলে $\\ln y = \\lim_{x \\to 0^+} x^k \\ln x = \\lim_{x \\to 0^+} \\frac{\\ln x}{x^{-k}}$। L'Hôpital নিয়মে $= \\lim_{x \\to 0^+} \\frac{1/x}{-k x^{-k-1}} = \\lim_{x \\to 0^+} \\left(-\\frac{x^k}{k}\\right) = 0$ (যখন $k > 0$)। অতএব $y = e^0 = 1$।"
+    },
+    {
+      "id": 72,
+      "subject": "math",
+      "text": "$\\int \\frac{e^{5x} + e^{3x}}{e^x + e^{-x}}\\,dx$ এর মান হলো:",
+      "options": {
+        "a": "$e^{2x} + 5 + C$",
+        "b": "$\\frac{1}{4}e^{4x} + C$",
+        "c": "$e^{3x} + C$",
+        "d": "$e^{4x} + 5 + C$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "লব থেকে $e^{4x}$ কমন নিলে: $\\int \\frac{e^{4x}(e^x + e^{-x})}{e^x + e^{-x}}\\,dx = \\int e^{4x}\\,dx = \\frac{1}{4}e^{4x} + C$।"
+    },
+    {
+      "id": 73,
+      "subject": "math",
+      "text": "$\\tan 2\\theta \\tan \\theta = 1$ এর সাধারণ সমাধান হলো:",
+      "options": {
+        "a": "$2n\\pi + \\frac{\\pi}{3}$",
+        "b": "$2n\\pi \\pm \\frac{\\pi}{3}$",
+        "c": "$n\\pi + \\frac{\\pi}{6}$",
+        "d": "$n\\pi \\pm \\frac{\\pi}{6}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$\\frac{2\\tan\\theta}{1 - \\tan^2\\theta} \\cdot \\tan\\theta = 1 \\Rightarrow 2\\tan^2\\theta = 1 - \\tan^2\\theta \\Rightarrow 3\\tan^2\\theta = 1 \\Rightarrow \\tan^2\\theta = \\frac{1}{3} = \\tan^2\\frac{\\pi}{6}$। অতএব সাধারণ সমাধান $\\theta = n\\pi \\pm \\frac{\\pi}{6}$।"
+    },
+    {
+      "id": 74,
+      "subject": "math",
+      "text": "$A = \\begin{bmatrix} 3 & 4 \\end{bmatrix}$ এবং $B = \\begin{bmatrix} 1 & -2 & 0 \\\\ 4 & 5 & -3 \\end{bmatrix}$ হলে, $AB = ?$",
+      "options": {
+        "a": "$\\begin{bmatrix} 3 & -6 & 0 \\\\ 12 & 15 & -9 \\end{bmatrix}$",
+        "b": "$\\begin{bmatrix} 4 & -8 & 0 \\\\ 16 & 20 & -12 \\end{bmatrix}$",
+        "c": "$\\begin{bmatrix} 19 \\\\ 14 \\\\ -12 \\end{bmatrix}$",
+        "d": "$\\begin{bmatrix} 19 & 14 & -12 \\end{bmatrix}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "$A$ ($1\\times 2$) এবং $B$ ($2\\times 3$)-এর গুণফল $AB$ হবে $1\\times 3$ ম্যাট্রিক্স: $\\begin{bmatrix} 3(1)+4(4) & 3(-2)+4(5) & 3(0)+4(-3) \\end{bmatrix} = \\begin{bmatrix} 19 & 14 & -12 \\end{bmatrix}$।"
+    },
+    {
+      "id": 75,
+      "subject": "math",
+      "text": "$-2 - 2i$ জটিল রাশিটির আর্গুমেন্ট কোনটি?",
+      "options": {
+        "a": "$\\frac{\\pi}{4}$",
+        "b": "$\\frac{2\\pi}{3}$",
+        "c": "$\\frac{5\\pi}{4}$",
+        "d": "$\\frac{\\pi}{3}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$-2 - 2i$ বিন্দুটি তৃতীয় চতুর্ভাগে অবস্থিত। $[0, 2\\pi)$ পরিসরে এর আর্গুমেন্ট $\\theta = \\pi + \\tan^{-1}\\left|\\frac{-2}{-2}\\right| = \\pi + \\frac{\\pi}{4} = \\frac{5\\pi}{4}$। (মুখ্য আর্গুমেন্ট $(-\\pi, \\pi]$ পরিসরে হলে $-\\frac{3\\pi}{4}$)।"
+    },
+    {
+      "id": 76,
+      "subject": "math",
+      "text": "$1 - 1 + 1 - 1 + 1 - 1 \\cdots n$ সংখ্যক পদের যোগফল হবে:",
+      "options": {
+        "a": "$0$",
+        "b": "$1$",
+        "c": "$\\frac{1}{2}\\{1 - (-1)^n\\}$",
+        "d": "$\\{1 - (-1)^n\\}$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "এটি একটি গুণোত্তর ধারা যার প্রথম পদ $a = 1$ ও সাধারণ অনুপাত $r = -1$। যোগফল $S_n = \\frac{a(1 - r^n)}{1 - r} = \\frac{1(1 - (-1)^n)}{1 - (-1)} = \\frac{1}{2}\\{1 - (-1)^n\\}$। (যা বিজোড় $n$-এ $1$ ও জোড় $n$-এ $0$ দেয়)।"
+    },
+    {
+      "id": 77,
+      "subject": "math",
+      "text": "কাজের পরিমাণ সবচেয়ে বেশি হবে যখন প্রযুক্ত বল ও সরণের মধ্যে কোণের মান হবে:",
+      "options": {
+        "a": "$30^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$0^\\circ$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "কাজ $W = Fs\\cos\\theta$। $\\cos\\theta$-এর সর্বোচ্চ মান $+1$ যখন $\\theta = 0^\\circ$, তাই $0^\\circ$ কোণে কাজের পরিমাণ সবচেয়ে বেশি ($W_{\\max} = Fs$)।"
+    },
+    {
+      "id": 78,
+      "subject": "math",
+      "text": "$x$ এর কোন মানের জন্য $\\begin{vmatrix} x^2 & x & 2 \\\\ 3 & 1 & 1 \\\\ 0 & 0 & -5 \\end{vmatrix} = 0$ হবে?",
+      "options": {
+        "a": "$0,\\; 3$",
+        "b": "$0,\\; -3$",
+        "c": "$2,\\; 0$",
+        "d": "$3,\\; 2$"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "তৃতীয় সারি বরাবর বিস্তার করে: $-5(x^2 \\cdot 1 - 3x) = 0 \\Rightarrow x^2 - 3x = 0 \\Rightarrow x(x - 3) = 0 \\Rightarrow x = 0,\\; 3$।"
+    },
+    {
+      "id": 79,
+      "subject": "math",
+      "text": "$f(x) = \\sqrt{3 - x}$ ফাংশনটির ডোমেন হবে:",
+      "options": {
+        "a": "$[0, 3)$",
+        "b": "$(-\\infty, 3]$",
+        "c": "$[3, +\\infty)$",
+        "d": "$(-\\infty, +\\infty)$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "বাস্তব মানের জন্য রুটের ভিতরের রাশি অঋণাত্মক হতে হবে: $3 - x \\ge 0 \\Rightarrow x \\le 3$। অতএব ডোমেন $= (-\\infty, 3]$।"
+    },
+    {
+      "id": 80,
+      "subject": "math",
+      "text": "$2^{x+3} = 32$ হলে $3^{x+2}$ এর মান:",
+      "options": {
+        "a": "$9$",
+        "b": "$17$",
+        "c": "$81$",
+        "d": "$27$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "$2^{x+3} = 32 = 2^5 \\Rightarrow x + 3 = 5 \\Rightarrow x = 2$। অতএব $3^{x+2} = 3^{2+2} = 3^4 = 81$।"
+    },
+    {
+      "id": 81,
+      "subject": "math",
+      "text": "$4\\hat{i} + 2\\hat{j} - 3\\hat{k}$ এবং $\\lambda\\hat{i} - 3\\hat{j} + 2\\hat{k}$ ভেক্টরদ্বয় পরস্পর লম্ব হলে $\\lambda$ এর মান হবে:",
+      "options": {
+        "a": "$2$",
+        "b": "$3$",
+        "c": "$-3$",
+        "d": "$4$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ভেক্টরদ্বয় পরস্পর লম্ব হলে ডট গুণফল $= 0$: $4\\lambda + 2(-3) + (-3)(2) = 0 \\Rightarrow 4\\lambda - 12 = 0 \\Rightarrow \\lambda = 3$।"
+    },
+    {
+      "id": 82,
+      "subject": "math",
+      "text": "$\\int_0^{\\pi/2} \\cos^5 x \\sin x\\,dx$ এর মান:",
+      "options": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$\\frac{1}{6}$",
+        "c": "$-\\frac{1}{6}$",
+        "d": "$\\frac{1}{2}$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "ধরি $u = \\cos x \\Rightarrow du = -\\sin x\\,dx$। সীমা: $x = 0 \\Rightarrow u = 1$, $x = \\frac{\\pi}{2} \\Rightarrow u = 0$। অতএব $\\int_1^0 u^5(-du) = \\int_0^1 u^5\\,du = \\left[\\frac{u^6}{6}\\right]_0^1 = \\frac{1}{6}$।"
+    },
+    {
+      "id": 83,
+      "subject": "math",
+      "text": "$3x^2 + 4y^2 = 16$ সমীকরণটি কী প্রকাশ করে?",
+      "options": {
+        "a": "বৃত্ত",
+        "b": "পরাবৃত্ত",
+        "c": "অধিবৃত্ত",
+        "d": "উপবৃত্ত"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "উভয়পক্ষকে $16$ দিয়ে ভাগ করে পাই: $\\frac{x^2}{16/3} + \\frac{y^2}{4} = 1$, যা $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a \\ne b$) আকারের একটি উপবৃত্ত (Ellipse)।"
+    },
+    {
+      "id": 84,
+      "subject": "math",
+      "text": "$f(x) = x^2 + 4,\\; g(x) = 2x + 1$ হলে $f(g(2))$ এর মান:",
+      "options": {
+        "a": "$17$",
+        "b": "$16$",
+        "c": "$27$",
+        "d": "$29$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "প্রথমে $g(2) = 2(2) + 1 = 5$। এরপর $f(g(2)) = f(5) = 5^2 + 4 = 25 + 4 = 29$।"
+    },
+    {
+      "id": 85,
+      "subject": "math",
+      "text": "একটি গাড়ী ঘণ্টায় $8\\text{ km}$ বেগে চলছে। গাড়ীটি থেকে ঘণ্টায় $16\\text{ km}$ বেগে একটি বস্তু কত কোণে নিক্ষেপ করলে বস্তুটি গাড়ীর বেগের সাথে সমকোণে চলবে?",
+      "options": {
+        "a": "$30^\\circ$",
+        "b": "$60^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$120^\\circ$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanationImage": "assets/d4_q85_relative.svg",
+      "explanation": "লব্ধি বেগ গাড়ীর বেগের সাথে লম্ব ($90^\\circ$) হতে হলে: $u + v\\cos\\theta = 0 \\Rightarrow 8 + 16\\cos\\theta = 0 \\Rightarrow \\cos\\theta = -\\frac{1}{2} \\Rightarrow \\theta = 120^\\circ$।"
+    },
+    {
+      "id": 86,
+      "subject": "math",
+      "text": "$\\lambda$ এর মান কত হলে $3x - 4y + 1 = 0$ এবং $4x + \\lambda y + 22 = 0$ সরলরেখাদ্বয় পরস্পর লম্ব হবে?",
+      "options": {
+        "a": "$4$",
+        "b": "$-4$",
+        "c": "$3$",
+        "d": "$-3$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "দুটি সরলরেখা $a_1x + b_1y + c_1 = 0$ ও $a_2x + b_2y + c_2 = 0$ পরস্পর লম্ব হওয়ার শর্ত $a_1a_2 + b_1b_2 = 0$। তাই $3(4) + (-4)(\\lambda) = 0 \\Rightarrow 12 - 4\\lambda = 0 \\Rightarrow \\lambda = 3$।"
+    },
+    {
+      "id": 87,
+      "subject": "math",
+      "text": "$k$ এর মান কত হলে $y = 3x + k$ সরলরেখাটি $x^2 + y^2 = 10$ বৃত্তের স্পর্শক হবে?",
+      "options": {
+        "a": "$9$",
+        "b": "$10$",
+        "c": "$18$",
+        "d": "$20$"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "$y = mx + c$ রেখাটি $x^2 + y^2 = r^2$ বৃত্তের স্পর্শক হওয়ার শর্ত $c = \\pm r\\sqrt{1 + m^2}$। এখানে $m = 3, r = \\sqrt{10} \\Rightarrow k = \\pm\\sqrt{10}\\sqrt{1 + 3^2} = \\pm\\sqrt{10} \\cdot \\sqrt{10} = \\pm 10$। অপশনে সঠিক উত্তর $10$।"
+    },
+    {
+      "id": 88,
+      "subject": "math",
+      "text": "$y = 3x^2 + 2x - 1$ বক্ররেখার $(2, 0)$ বিন্দুতে ঢাল কত?",
+      "options": {
+        "a": "$0$",
+        "b": "$8$",
+        "c": "$14$",
+        "d": "$16$"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "ঢাল $\\frac{dy}{dx} = 6x + 2$। $x = 2$ বসালে ঢাল $= 6(2) + 2 = 14$। (উল্লেখ্য, প্রদত্ত প্রশ্নে $(2, 0)$ বিন্দুটি বক্ররেখার ওপর অবস্থিত নয়, কারণ $x=2$-এ $y=15$ হয়; তবুও $x=2$ অনুযায়ী প্রমিত উত্তর $14$)।"
+    },
+    {
+      "id": 89,
+      "subject": "math",
+      "text": "$ax^2 + 3x + 4 = 0$ সমীকরণের মূলদ্বয় সমান হলে $a$ এর মান কত?",
+      "options": {
+        "a": "$\\frac{16}{9}$",
+        "b": "$-\\frac{16}{9}$",
+        "c": "$-\\frac{9}{16}$",
+        "d": "$\\frac{9}{16}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "মূলদ্বয় সমান হলে নিশ্চায়ক $b^2 - 4ac = 0 \\Rightarrow 3^2 - 4(a)(4) = 0 \\Rightarrow 9 - 16a = 0 \\Rightarrow a = \\frac{9}{16}$।"
+    },
+    {
+      "id": 90,
+      "subject": "math",
+      "text": "$y = x^3 \\ln x$ হলে $\\frac{d^4y}{dx^4}$ এর মান হবে:",
+      "options": {
+        "a": "$x^2(1 + 3\\ln x)$",
+        "b": "$x(5 + 6\\ln x)$",
+        "c": "$11 + 6\\ln x$",
+        "d": "$\\frac{6}{x}$"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "পরপর অন্তরীকরণ করে: $y_1 = 3x^2\\ln x + x^2$; $y_2 = 6x\\ln x + 5x$; $y_3 = 6\\ln x + 11$; অতএব $y_4 = \\frac{d^4y}{dx^4} = \\frac{6}{x}$।"
+    },
+    {
+      "id": 91,
+      "subject": "english",
+      "text": "Which spelling is correct?",
+      "options": {
+        "a": "Exaggeration",
+        "b": "Exageration",
+        "c": "Exaggerration",
+        "d": "Exagerration"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "সঠিক বানান হলো 'Exaggeration' (অতিরঞ্জন) — এতে দুটি 'g' এবং একটি 'r' থাকে।"
+    },
+    {
+      "id": 92,
+      "subject": "english",
+      "text": "Do you feel like ____?",
+      "options": {
+        "a": "talk to me",
+        "b": "talking to me",
+        "c": "will talk to me",
+        "d": "talked to me"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "'Feel like' ফ্রেজটির পরে সর্বদা verb-এর সাথে -ing (gerund) বসে। তাই সঠিক উত্তর 'talking to me'।"
+    },
+    {
+      "id": 93,
+      "subject": "english",
+      "text": "The passive form of the sentence \"Don't laugh at the have-nots\" is ____.",
+      "options": {
+        "a": "Let not the have-nots be laughed at",
+        "b": "Let not the have-nots be laugh at",
+        "c": "The have-nots should not be laughed at",
+        "d": "Let the have-nots be not laughed at"
+      },
+      "answer": [
+        "a"
+      ],
+      "answerMode": "single",
+      "explanation": "Negative imperative বাক্যের Passive গঠন: Let not + object + be + V3 (+ preposition)। তাই সঠিক উত্তর 'Let not the have-nots be laughed at'।"
+    },
+    {
+      "id": 94,
+      "subject": "english",
+      "text": "How ____ to the airport from the hotel?",
+      "options": {
+        "a": "you got",
+        "b": "did you get",
+        "c": "got you",
+        "d": "you did get"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "Past Indefinite প্রশ্নবোধক বাক্যে গঠন: Wh-word + did + subject + V1 (base verb)? তাই সঠিক উত্তর 'did you get'।"
+    },
+    {
+      "id": 95,
+      "subject": "english",
+      "text": "Pantho had left his book ____ the bed before he got ____ his room.",
+      "options": {
+        "a": "at/into",
+        "b": "on/out of",
+        "c": "in/towards",
+        "d": "by/on"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "বিছানার ওপরে রাখা বোঝাতে 'on the bed' এবং কক্ষ থেকে বের হওয়া বোঝাতে 'got out of his room' ব্যবহৃত হয়।"
+    },
+    {
+      "id": 96,
+      "subject": "english",
+      "text": "Our next chemistry class is ____ 11 o'clock ____ Tuesday.",
+      "options": {
+        "a": "in/from",
+        "b": "on/by",
+        "c": "at/on",
+        "d": "around/in"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "নির্দিষ্ট সময়ের আগে 'at' (at 11 o'clock) এবং বার বা দিনের নামের আগে 'on' (on Tuesday) ব্যবহৃত হয়।"
+    },
+    {
+      "id": 97,
+      "subject": "english",
+      "text": "This price is by far ____ one you can ever get for this phone.",
+      "options": {
+        "a": "as good as",
+        "b": "the best",
+        "c": "better",
+        "d": "the better"
+      },
+      "answer": [
+        "b"
+      ],
+      "answerMode": "single",
+      "explanation": "'by far' সাধারণত superlative degree-কে জোর দেওয়ার জন্য ব্যবহৃত হয়। তাই সঠিক উত্তর 'the best'।"
+    },
+    {
+      "id": 98,
+      "subject": "english",
+      "text": "She ____ the room a few minutes ago.",
+      "options": {
+        "a": "has left",
+        "b": "was left",
+        "c": "left",
+        "d": "leaves"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "বাক্যে 'ago', 'yesterday', 'last night' ইত্যাদি অতীত নির্দেশক শব্দ থাকলে Past Indefinite tense বসে। তাই সঠিক উত্তর 'left'।"
+    },
+    {
+      "id": 99,
+      "subject": "english",
+      "text": "He doesn't seem to be ashamed ____ his conduct.",
+      "options": {
+        "a": "for",
+        "b": "in",
+        "c": "of",
+        "d": "at"
+      },
+      "answer": [
+        "c"
+      ],
+      "answerMode": "single",
+      "explanation": "'Ashamed' শব্দের সাথে যথাযথ preposition হিসেবে সর্বদা 'of' বসে (ashamed of something = কোনো কিছুতে লজ্জিত)।"
+    },
+    {
+      "id": 100,
+      "subject": "english",
+      "text": "Sometimes I wish ____ the guitar.",
+      "options": {
+        "a": "I shall play",
+        "b": "I can play",
+        "c": "I play",
+        "d": "I could play"
+      },
+      "answer": [
+        "d"
+      ],
+      "answerMode": "single",
+      "explanation": "বর্তমানের কোনো অবাস্তব ইচ্ছা বা সামর্থ্য বোঝাতে 'wish'-এর পরে Past Simple বা 'could + base verb' বসে। তাই 'I could play' সঠিক।"
+    }
+  ]
+}
